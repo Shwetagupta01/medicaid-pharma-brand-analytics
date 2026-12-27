@@ -1,0 +1,21 @@
+brand_name_clean,generic_name,tot_mftr,spend_2020_m,spend_2024_m,dollar_change_20_24_m,tot_claims_2024,avg_spend_per_claim_2024,outlier_flag_2024
+Ozempic,Semaglutide,1,274.52,3412.24,3137.72,3312575,1030.09,0
+Jardiance,Empagliflozin,1,461.53,2241.27,1779.73,2720387,823.88,0
+Humira(Cf) Pen,Adalimumab,1,1762.92,3450.54,1687.62,384603,8971.7,0
+Dupixent Pen,Dupilumab,1,10.25,1641.44,1631.19,429353,3823.06,0
+Trulicity,Dulaglutide,1,594.54,2169.3,1574.75,2106289,1029.91,0
+Biktarvy,Bictegrav/Emtricit/Tenofov Ala,1,1807.25,3219.36,1412.11,761489,4227.72,0
+Wegovy,Semaglutide,1,0.0,1243.26,1243.26,1087191,1143.55,1
+Mounjaro,Tirzepatide,1,0.0,993.03,993.03,946145,1049.55,0
+Vraylar,Cariprazine HCl,1,509.6,1469.71,960.12,1043161,1408.91,0
+Stelara,Ustekinumab,1,725.02,1613.52,888.5,67770,23808.71,0
+Trikafta,Elexacaftor/Tezacaftor/IVacaft,1,810.05,1561.88,751.83,60733,25717.21,0
+Skyrizi Pen,Risankizumab-Rzaa,1,0.0,744.06,744.06,37460,19862.83,0
+Farxiga,Dapagliflozin Propanediol,1,109.11,816.86,707.74,1075110,759.79,0
+Eliquis,Apixaban,1,590.07,1294.88,704.81,2047559,632.4,0
+Invega Sustenna,Paliperidone Palmitate,1,1164.78,1758.46,593.68,641152,2742.66,0
+Rinvoq,Upadacitinib,1,37.86,592.5,554.64,84485,7013.07,0
+Nurtec ODT,Rimegepant Sulfate,1,13.79,513.68,499.89,421074,1219.93,0
+Hemlibra,Emicizumab-Kxwh,1,474.85,937.77,462.92,30662,30584.02,0
+Trelegy Ellipta,Fluticasone/Umeclidin/Vilanter,1,68.21,519.83,451.62,765604,678.98,0
+Sublocade,Buprenorphine,1,104.67,548.91,444.23,285917,1919.81,0

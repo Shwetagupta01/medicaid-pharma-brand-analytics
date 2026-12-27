@@ -1,0 +1,26 @@
+rank_2024,brand_name_clean,generic_name,product_type,tot_mftr,spend_2020_m,spend_2023_m,spend_2024_m,spend_share_2024_pct,spend_yoy_23_24_pct,tot_claims_2024,avg_spend_per_claim_2024,unit_cost_cagr_20_24_pct,outlier_flag_2024
+1,Humira(Cf) Pen,Adalimumab,Branded,1,1762.92,4225.08,3450.54,3.1,-18.33,384603,8971.7,8.02,0
+2,Ozempic,Semaglutide,Branded,1,274.52,2146.03,3412.24,3.07,59.0,3312575,1030.09,-7.11,0
+3,Biktarvy,Bictegrav/Emtricit/Tenofov Ala,Branded,1,1807.25,3153.92,3219.36,2.89,2.07,761489,4227.72,4.96,0
+4,Jardiance,Empagliflozin,Branded,1,461.53,1832.17,2241.27,2.01,22.33,2720387,823.88,3.83,0
+5,Trulicity,Dulaglutide,Branded,1,594.54,2870.79,2169.3,1.95,-24.44,2106289,1029.91,19.89,0
+6,Invega Sustenna,Paliperidone Palmitate,Branded,1,1164.78,1658.92,1758.46,1.58,6.0,641152,2742.66,5.19,0
+7,Dupixent Pen,Dupilumab,Branded,1,10.25,1090.72,1641.44,1.48,50.49,429353,3823.06,7.31,0
+8,Stelara,Ustekinumab,Branded,1,725.02,1693.89,1613.52,1.45,-4.74,67770,23808.71,4.81,0
+9,Trikafta,Elexacaftor/Tezacaftor/IVacaft,Branded,1,810.05,1491.83,1561.88,1.4,4.7,60733,25717.21,4.34,0
+10,Vraylar,Cariprazine HCl,Branded,1,509.6,1207.97,1469.71,1.32,21.67,1043161,1408.91,4.05,0
+11,Eliquis,Apixaban,Branded,1,590.07,1174.14,1294.88,1.16,10.28,2047559,632.4,5.49,0
+12,Wegovy,Semaglutide,Branded,1,,534.86,1243.26,1.12,132.45,1087191,1143.55,-2.91,1
+13,Vyvanse,Lisdexamfetamine Dimesylate,Branded,1,1030.7,1418.61,1157.18,1.04,-18.43,3080212,375.68,5.0,0
+14,Mounjaro,Tirzepatide,Branded,1,,451.66,993.03,0.89,119.86,946145,1049.55,4.13,0
+15,Hemlibra,Emicizumab-Kxwh,Branded,1,474.85,935.23,937.77,0.84,0.27,30662,30584.02,2.65,0
+16,Suboxone,Buprenorphine HCl/Naloxone HCl,Branded,1,857.92,982.53,889.16,0.8,-9.5,2706071,328.58,-0.08,0
+17,Enbrel Sureclick,Etanercept,Branded,1,511.41,852.49,868.01,0.78,1.82,115972,7484.64,7.63,0
+18,Keytruda,Pembrolizumab,Branded,1,529.28,818.67,829.45,0.75,1.32,80231,10338.25,3.85,0
+19,Farxiga,Dapagliflozin Propanediol,Branded,1,109.11,757.29,816.86,0.73,7.87,1075110,759.79,3.04,0
+20,Abilify Maintena,Aripiprazole,Branded,1,522.36,783.18,810.05,0.73,3.43,322803,2509.42,4.43,0
+21,Skyrizi Pen,Risankizumab-Rzaa,Branded,1,,535.5,744.06,0.67,38.95,37460,19862.83,5.19,0
+22,Dupixent Syringe,Dupilumab,Branded,1,379.91,734.48,726.81,0.65,-1.04,197560,3678.95,7.01,0
+23,Symbicort,Budesonide/Formoterol Fumarate,Branded,1,508.52,912.47,656.17,0.59,-28.09,2640530,248.5,-10.0,0
+24,Januvia,Sitagliptin Phosphate,Branded,1,573.44,694.67,646.67,0.58,-6.91,835391,774.09,4.66,0
+25,Entresto,Sacubitril/Valsartan,Branded,1,180.37,563.5,624.31,0.56,10.79,765094,815.99,5.25,0

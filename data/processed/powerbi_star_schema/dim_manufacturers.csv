@@ -1,0 +1,984 @@
+mftr_id,mftr_name_raw,mftr_name_clean,product_rows_total,active_products_2024,total_spend_2020,total_spend_2024,total_claims_2024
+1,Abbvie US LLC,Abbvie US LLC,41,41,4183162759.32,7442618203.58,2147855
+2,Novo Nordisk,Novo Nordisk,50,50,2819066815.80,6300983792.23,6813726
+3,Eli Lilly & Co.,Eli Lilly & Co.,62,62,2856483582.35,5676003011.32,6976070
+4,Gilead Sciences,Gilead Sciences,23,23,4380172658.58,4695659545.72,1203228
+5,Janssen Pharm.,Janssen Pharm.,19,19,2521897999.55,3685184183.45,2988206
+6,Novartis,Novartis,62,62,1729462544.82,3540799557.42,1173211
+7,Boehringer Ing.,Boehringer Ing.,28,28,1559455457.16,3345420228.82,4458168
+8,"Genentech, Inc.","Genentech, Inc.",40,40,2359569036.83,3154987349.27,786349
+9,Sanofi-Aventis,Sanofi-Aventis,34,34,1957385155.96,2924739106.07,3690078
+10,Astrazeneca,Astrazeneca,36,36,1330896798.24,2636723442.15,4556938
+11,Allergan Inc.,Allergan Inc.,57,57,1097877610.71,2633613359.34,3850946
+12,Amgen,Amgen,32,32,1978258055.69,2580127011.64,1633176
+13,Takeda Pharmace,Takeda Pharmace,32,32,1909284154.88,2503815808.35,5062195
+14,BMS Primarycare,BMS Primarycare,21,21,1290779720.67,2181210167.82,3044860
+15,Merck Sharp & D,Merck Sharp & D,53,53,1988055768.01,2048477738.93,1626300
+16,Janssen Biotech*,Janssen Biotech,2,2,800962881.44,1964750417.50,94366
+17,Glaxosmithkline,Glaxosmithkline,31,31,1804968197.89,1770140231.64,7845078
+18,Vertex Pharmace,Vertex Pharmace,4,4,1246743264.14,1674703849.05,65122
+19,Otsuka America,Otsuka America,8,8,863274193.05,1569306546.00,689597
+20,Indivior Inc.,Indivior Inc.,4,4,973582088.22,1486371176.39,3011307
+21,Viiv Healthcare,Viiv Healthcare,15,15,1046473475.91,1326088654.73,375411
+22,Pfizer US Pharm,Pfizer US Pharm,66,66,1185362328.62,1124519997.70,716008
+23,Teva USA,Teva USA,247,247,959521286.32,1105374368.45,34692751
+24,Alkermes Inc,Alkermes Inc,4,4,518197350.50,833515239.75,461502
+25,Aurobindo Pharm,Aurobindo Pharm,283,283,493826362.92,773785983.73,57138176
+26,Prasco Labs,Prasco Labs,54,54,508772784.41,755350104.95,6734222
+27,Jazz Pharmaceut,Jazz Pharmaceut,6,6,414405746.22,751660950.48,167347
+28,Horizon/Amgen,Horizon/Amgen,10,10,407782118.97,737313715.26,18413
+29,Sarepta Therape,Sarepta Therape,4,4,218164783.67,662873507.76,14625
+30,Amneal Pharmace,Amneal Pharmace,243,243,650903317.28,634033556.19,21498559
+31,West-Ward/Hikma,West-Ward/Hikma,161,161,514193086.21,603942849.04,16389336
+32,Neurocrine Bios,Neurocrine Bios,3,3,241172828.03,591349833.27,78617
+33,Actelion Pharma,Actelion Pharma,7,7,306444677.88,544951036.62,35641
+34,Baxter Healthca,Baxter Healthca,110,110,284555258.07,535881651.57,2470915
+35,"Bayer,Pharm Div","Bayer,Pharm Div",28,28,438929446.15,531363871.67,390439
+36,Fresenius Kabi,Fresenius Kabi,177,177,334711577.73,525589834.22,2166462
+37,Biohaven/Pfizer,Biohaven/Pfizer,1,1,13794024.51,513679353.84,421074
+38,CSL Behring LLC,CSL Behring LLC,14,14,380703623.47,497698389.53,114666
+39,Janssen Biotech,Janssen Biotech,13,13,389397352.94,496055992.38,121492
+40,Baxalta US Inc.,Baxalta US Inc.,13,13,567142850.24,484941924.43,63315
+41,Celgene/BMS,Celgene/BMS,10,10,480756240.83,479249687.04,32236
+42,Salix Pharmaceu,Salix Pharmaceu,9,9,312367653.87,472465834.36,277029
+43,Dr.Reddy'S Lab,Dr.Reddy'S Lab,197,197,360978117.89,468035993.24,17727500
+44,Lupin Pharmaceu,Lupin Pharmaceu,156,156,446620234.25,463620603.81,25391994
+45,Organon LLC,Organon LLC,32,32,0.00,458411160.30,968982
+46,Janssen Product,Janssen Product,9,9,567744328.65,456210131.18,154695
+47,Asegua Therapeu,Asegua Therapeu,2,2,356792685.90,453622916.54,57798
+48,Hospira/Pfizer,Hospira/Pfizer,139,139,353038108.50,445982065.07,2348834
+49,Regeneron Pharm,Regeneron Pharm,5,5,241280058.49,437463429.34,249855
+50,Bioverativ Ther,Bioverativ Ther,3,3,284997452.56,435852387.92,12249
+51,Apotex Corp,Apotex Corp,140,140,296301249.40,430322010.94,14334088
+52,Alexion Pharmac,Alexion Pharmac,5,5,270690596.54,402491738.30,8854
+53,Sandoz,Sandoz,202,202,411385063.83,399835799.18,10133622
+54,Biogen-Idec,Biogen-Idec,10,10,698540759.02,392802487.86,37810
+55,Mylan,Mylan,200,200,548755516.25,378955580.44,9086112
+56,UCB Pharma*,UCB Pharma,3,3,612344799.92,356625212.19,240189
+57,UCB Pharma,UCB Pharma,9,9,173549641.08,349200988.42,147177
+58,Pfizer Labs.,Pfizer Labs.,11,11,338004.24,343332579.54,274200
+59,Zydus Pharmaceu,Zydus Pharmaceu,159,159,305357893.67,341617716.66,20678032
+60,Intra-Cellular,Intra-Cellular,1,1,7426227.03,327441952.48,204859
+61,Astellas Pharma,Astellas Pharma,12,12,223156001.03,325904638.30,378421
+62,Rising Pharm,Rising Pharm,190,190,157067240.36,315882904.80,22212962
+63,United Therap,United Therap,10,10,199806121.49,313230090.15,23368
+64,Padagis,Padagis,118,118,334026021.92,300988759.78,13639915
+65,Teva Neuroscien,Teva Neuroscien,5,5,98180629.05,300094840.76,61688
+66,Incyte Corporat,Incyte Corporat,3,3,98996127.20,291172965.24,71520
+67,Camber Pharmace,Camber Pharmace,150,150,164938204.67,286703080.43,15656345
+68,Genzyme,Genzyme,13,13,387426274.23,278948524.40,119782
+69,Supernus Pharma,Supernus Pharma,3,3,135164585.31,269115327.39,460025
+70,Major Pharmaceu,Major Pharmaceu,334,334,228696064.95,266911112.55,11815498
+71,Allergan/Botox,Allergan/Botox,1,1,175811964.83,266150437.07,312896
+72,Northstar Rx Ll,Northstar Rx Ll,224,224,232561701.62,260718286.07,15585492
+73,Biomarin Pharma,Biomarin Pharma,6,6,190650638.00,256649496.97,9699
+74,Pharmacia-Upjhn,Pharmacia-Upjhn,42,42,227351360.49,255488706.11,433071
+75,"Cipla USA, Inc.","Cipla USA, Inc.",85,85,254520545.60,253078732.60,11674012
+76,Tris Pharma Inc,Tris Pharma Inc,25,25,146689305.73,247010960.37,2835837
+77,Ascend Laborato,Ascend Laborato,88,88,188820246.58,242405664.42,16439103
+78,Mallinck-Specgx,Mallinck-Specgx,29,29,346911947.04,241661702.11,9263068
+79,"Kyowa Kirin, In","Kyowa Kirin, In",4,4,3326618.40,240916420.87,10348
+80,Eisai Inc.,Eisai Inc.,8,8,372438775.44,239616479.05,62753
+81,Glenmark Pharma,Glenmark Pharma,132,132,229363792.03,237656790.43,13817410
+82,Acadia Pharmace,Acadia Pharmace,2,2,7258026.99,234589888.12,7638
+83,Glaxosmithkline*,Glaxosmithkline,3,3,88862779.83,231948670.32,59784
+84,Actavis/Teva,Actavis/Teva,164,164,431561375.82,208153189.68,8635831
+85,Ptc Therapeutic,Ptc Therapeutic,1,1,83736897.80,202730746.51,16784
+86,Sumitomo Pharma,Sumitomo Pharma,4,4,98713707.69,202013196.67,157507
+87,Lundbeck Inc.,Lundbeck Inc.,5,5,307499242.21,197412798.32,34126
+88,Hospira/Pfizer*,Hospira/Pfizer,9,9,205958873.64,196613432.36,1404093
+89,Shire US Inc.,Shire US Inc.,11,11,188473548.44,190801477.03,137373
+90,Seagen/Pfizer,Seagen/Pfizer,4,4,85474947.85,190291089.59,13686
+91,Alvogen Inc,Alvogen Inc,39,39,263491872.82,190228051.41,2890127
+92,Zogenix/UCB Pha,Zogenix/UCB Pha,1,1,4007381.84,189778319.96,14760
+93,"Chiesi USA, Inc","Chiesi USA, Inc",14,14,36261749.23,187451405.07,7638
+94,Grifols Therape,Grifols Therape,9,9,158827523.96,187390906.60,58257
+95,Mylan Sp-Viatri,Mylan Sp-Viatri,35,35,145262182.35,182448412.88,518977
+96,Fresenius Medic,Fresenius Medic,3,3,203582371.36,182062126.12,1118102
+97,Unichem Pharmac,Unichem Pharmac,42,42,78569314.36,170392956.53,17287449
+98,App/Fresenius K,App/Fresenius K,78,78,317270244.47,164394721.18,897484
+99,Abbvie US LLC*,Abbvie US LLC,1,1,0.00,164335297.35,10792
+100,Octapharma USA,Octapharma USA,8,8,93306766.57,155165324.90,18562
+101,Nestle Nutritio,Nestle Nutritio,3,3,4432.84,152539546.94,64093
+102,Strides Pharma,Strides Pharma,68,68,112614362.71,152461231.40,7798753
+103,Sk Life Science,Sk Life Science,1,1,2076763.14,151332539.92,115564
+104,Amgen USA Inc.,Amgen USA Inc.,4,4,22558679.10,146237557.63,209460
+105,Taro Pharm USA,Taro Pharm USA,103,103,154857143.76,139110502.34,6813565
+106,Granules Pharma,Granules Pharma,34,34,24590267.20,139037100.60,10493275
+107,Catalyst Pharma,Catalyst Pharma,3,3,5495275.67,139034470.76,64555
+108,Avet Pharmaceut,Avet Pharmaceut,102,102,96344236.19,138721072.88,6401887
+109,Neurelis Inc.,Neurelis Inc.,1,1,5326430.44,138002550.20,153120
+110,Par Pharm.,Par Pharm.,97,97,194478746.25,137251547.64,2018827
+111,Baxter Healthca*,Baxter Healthca,4,4,78729813.68,136222589.16,580922
+112,Meitheal Pharma,Meitheal Pharma,53,53,15121708.26,135047513.35,1408746
+113,Amer. Regent,Amer. Regent,43,43,105876080.86,131456324.06,941541
+114,Solco Healthcar,Solco Healthcar,66,66,99977315.91,130212872.52,10581859
+115,"Exelixis, Inc.","Exelixis, Inc.",2,2,57461788.35,129350071.73,5365
+116,Epic Pharma LLC,Epic Pharma LLC,57,57,38696239.79,129023451.95,9225011
+117,"Daiichi Sankyo,","Daiichi Sankyo,",4,4,10581552.16,126527851.65,18959
+118,Upsher-Smith La,Upsher-Smith La,44,44,81278056.53,126292767.34,1948871
+119,Teva Pharm,Teva Pharm,31,31,3598964.96,126096075.47,393310
+120,Sun Pharma Glob,Sun Pharma Glob,63,63,89579415.01,121255967.22,1352402
+121,Pfizer/Viatris,Pfizer/Viatris,23,23,158494095.78,120306524.97,167116
+122,Bausch Health U,Bausch Health U,53,53,122851752.37,119263108.20,609684
+123,Novartis Gene T,Novartis Gene T,1,1,74521903.58,118947579.38,87
+124,Global Blood Th,Global Blood Th,1,1,46478239.29,118648191.49,9912
+125,Ascendis Pharma,Ascendis Pharma,1,1,0.00,118204352.88,15139
+126,Harmony Bioscie,Harmony Bioscie,1,1,15438450.97,118053864.47,10486
+127,Sobi-Swedish Or,Sobi-Swedish Or,6,6,50462374.59,116428135.64,28157
+128,Braeburn Inc.,Braeburn Inc.,1,1,0.00,115159634.27,85608
+129,Novartis/Sandoz,Novartis/Sandoz,15,15,310841624.70,115021625.99,469865
+130,"Emd Serono, Inc","Emd Serono, Inc",8,8,118421599.92,114944822.87,6055
+131,Azurity Pharmac,Azurity Pharmac,12,12,52907598.65,111551992.53,138082
+132,Lannett Co. Inc,Lannett Co. Inc,78,78,194075002.29,110214201.91,2285746
+133,Fresenius Kabi*,Fresenius Kabi,10,10,60218142.70,109220611.17,725717
+134,Sun Pharmaceuti,Sun Pharmaceuti,108,108,106576065.64,108105186.35,2482741
+135,Ironshore Pharm,Ironshore Pharm,1,1,24074698.43,107519090.75,251521
+136,Ajanta Pharma L,Ajanta Pharma L,43,43,70763086.98,107259376.01,5177651
+137,Wyeth/Pfizer,Wyeth/Pfizer,15,15,136552578.38,105261519.63,136261
+138,Axsome Therapeu,Axsome Therapeu,2,2,0.00,103125722.49,110433
+139,Torrent Pharmac,Torrent Pharmac,67,67,108565747.95,101202522.97,8103818
+140,B.Braun*,B.Braun,2,2,76197239.79,101197618.38,878178
+141,Mylan Instituti,Mylan Instituti,139,139,125521716.14,98603702.14,825261
+142,Ani Pharmaceuti,Ani Pharmaceuti,74,74,51079783.21,96944701.87,839851
+143,Rugby,Rugby,145,145,53710090.18,96335482.09,5811956
+144,Krystal Biotech,Krystal Biotech,1,1,0.00,94520924.71,3924
+145,"Pai Holding, Ll","Pai Holding, Ll",65,65,41336767.50,94383245.50,4432142
+146,Bluepoint Labor,Bluepoint Labor,103,103,48428506.43,93868603.06,6627973
+147,Bausch & Lomb I,Bausch & Lomb I,65,65,55395025.78,92684134.69,2543162
+148,Novartis/Bausch,Novartis/Bausch,1,1,6145911.51,92080635.07,111504
+149,Alembic Pharmac,Alembic Pharmac,118,118,50053953.34,92048960.81,5283652
+150,Purdue Pharma L,Purdue Pharma L,4,4,116953537.04,91140490.82,172437
+151,"Exeltis USA, In","Exeltis USA, In",13,13,39870626.86,90805203.80,405456
+152,GE Healthcare*,GE Healthcare,1,1,32445992.26,89896201.30,601399
+153,"Pharmacyclics,","Pharmacyclics,",1,1,137711262.16,89571319.15,5548
+154,Teva Specialty,Teva Specialty,11,11,465105418.64,89157607.01,384867
+155,Vifor (Internat,Vifor (Internat,3,3,152279554.99,89091950.38,527238
+156,Biocon Biologic,Biocon Biologic,7,7,0.00,89086625.80,383145
+157,Ingenus Pharmac,Ingenus Pharmac,55,55,38665171.27,85829758.28,2270151
+158,Hikma Pharmaceu,Hikma Pharmaceu,57,57,14690510.96,84306201.56,357448
+159,Mirum Pharmaceu,Mirum Pharmaceu,1,1,0.00,84177025.35,1672
+160,Actavis/Allerga,Actavis/Allerga,4,4,59114781.26,84152858.20,295598
+161,Icu Medical Inc,Icu Medical Inc,24,24,57702122.45,83161085.77,387409
+162,Sciegen Pharmac,Sciegen Pharmac,35,35,33395627.12,82488936.71,5876451
+163,Novadoz Pharmac,Novadoz Pharmac,46,46,45769402.78,81716824.03,4278993
+164,Puretek Corpora,Puretek Corpora,45,45,16528976.15,81382995.84,136365
+165,Vanda Pharmaceu,Vanda Pharmaceu,3,3,69903096.18,79482810.05,27733
+166,Sagent Pharmace,Sagent Pharmace,91,91,66623461.09,77459319.19,391068
+167,Scilex Pharmace,Scilex Pharmace,3,3,8251891.93,77209276.71,146671
+168,Astrazeneca/Ale,Astrazeneca/Ale,1,1,13448003.97,75829303.63,5352
+169,Eugia US LLC,Eugia US LLC,90,90,47553496.69,74583291.17,640710
+170,Reata/Biogen,Reata/Biogen,1,1,0.00,74401423.08,2477
+171,"Argenx US, Inc","Argenx US, Inc",2,2,0.00,73559125.63,4201
+172,Novitium/Ani Ph,Novitium/Ani Ph,45,45,38749604.47,72423973.94,3940002
+173,Corium/Prasco L,Corium/Prasco L,2,2,0.00,71692748.25,182368
+174,Corcept Therape,Corcept Therape,2,2,27294422.36,71105417.11,2035
+175,Servier Pharmac,Servier Pharmac,4,4,9352614.29,69264213.03,2783
+176,Bio Products La,Bio Products La,4,4,47523600.95,68112564.00,6000
+177,Amphastar Pharm,Amphastar Pharm,11,11,21747150.33,67488857.26,230839
+178,"Dompe US, Inc","Dompe US, Inc",1,1,20262260.01,67056560.00,1824
+179,"Genentech, Inc.*","Genentech, Inc.",1,1,57193933.70,66207210.25,30839
+180,"Cephalon,Inc.-T","Cephalon,Inc.-T",9,9,72361607.22,65967696.70,29773
+181,Oceanside Pharm,Oceanside Pharm,46,46,127922139.96,65545510.87,516038
+182,Astrazeneca/Pra,Astrazeneca/Pra,1,1,218055243.15,65003194.24,350647
+183,"Ns Pharma, Inc.","Ns Pharma, Inc.",1,1,0.00,64699974.41,1421
+184,B.Braun,B.Braun,43,43,47196666.02,63333760.60,324022
+185,Trigen Laborato,Trigen Laborato,21,21,93394222.29,61776352.43,1551795
+186,Advagen Pharma,Advagen Pharma,49,49,0.00,61389469.39,4676499
+187,Bionpharma Inc.,Bionpharma Inc.,54,54,37586528.99,61242612.43,4025547
+188,Pharming Health,Pharming Health,2,2,22994031.79,61159231.13,860
+189,Leading Pharma,Leading Pharma,31,31,31616738.42,60321798.98,5243549
+190,Accord Healthca,Accord Healthca,82,82,219781699.22,59954946.29,3735247
+191,Ahp,Ahp,265,265,81883130.87,59843099.58,435491
+192,Wyeth/Pfizer*,Wyeth/Pfizer,1,1,66540059.85,59789250.87,170212
+193,Ipsen Biopharma,Ipsen Biopharma,5,5,48916675.64,58798393.21,18085
+194,Salix Pharmaceu*,Salix Pharmaceu,1,1,15280087.06,58550006.72,28056
+195,Aurinia Pharma,Aurinia Pharma,1,1,0.00,57499876.10,4468
+196,Rhodes Pharmace,Rhodes Pharmace,23,23,87292090.08,57455093.70,1701743
+197,"Xiromed, LLC","Xiromed, LLC",44,44,27479053.90,57387657.87,2763071
+198,Rhythm Pharmace,Rhythm Pharmace,1,1,0.00,57135265.34,2054
+199,Breckenridge,Breckenridge,63,63,80712280.03,56974024.71,2260658
+200,Taiho Oncology,Taiho Oncology,3,3,25110323.98,56251235.15,4303
+201,Nephron Corp,Nephron Corp,8,8,48002661.88,56139475.36,1411474
+202,"Ardelyx, Inc","Ardelyx, Inc",2,2,0.00,53878137.99,24986
+203,Biocryst Pharma,Biocryst Pharma,1,1,0.00,53058725.82,1276
+204,Leo Pharma Inc.,Leo Pharma Inc.,6,6,17161841.65,52669214.04,22568
+205,Parapro LLC,Parapro LLC,2,2,50844417.11,52553479.09,196673
+206,Encube Ethicals,Encube Ethicals,26,26,9704553.08,52534796.56,1955205
+207,Xeris Pharmaceu,Xeris Pharmaceu,7,7,3350849.56,52396865.13,62401
+208,"Orexo US, Inc.","Orexo US, Inc.",1,1,39022553.92,48371013.90,135098
+209,Mylan*,Mylan,4,4,49471699.37,48244004.67,1628747
+210,Amryt/Chiesi,Amryt/Chiesi,2,2,37734133.64,47799015.57,527
+211,Amarin Pharma I,Amarin Pharma I,1,1,27423590.88,47392019.13,113164
+212,Qualitest/Par P,Qualitest/Par P,26,26,48813931.38,47246478.67,1469674
+213,Veloxis Pharmac,Veloxis Pharmac,1,1,23834316.55,47173379.09,61903
+214,"Beigene USA, In","Beigene USA, In",1,1,342448.99,47146301.67,3414
+215,Collegium Pharm,Collegium Pharm,3,3,37872867.85,47115462.50,68192
+216,Forest/Allergan,Forest/Allergan,8,8,125693188.58,47113447.66,207081
+217,Kedrion Biophar,Kedrion Biophar,8,8,31643192.58,46777442.82,41482
+218,Twi/Upsher,Twi/Upsher,23,23,16681531.27,46294441.94,1179326
+219,Biocon Pharma I,Biocon Pharma I,18,18,15670658.59,45792564.44,2602409
+220,Kiniksa Pharmac,Kiniksa Pharmac,1,1,0.00,45163482.04,2010
+221,Alnylam Pharmac,Alnylam Pharmac,4,4,7042538.51,44927655.38,867
+222,Macleods Pharma,Macleods Pharma,72,72,50535590.97,44820261.88,2985960
+223,Ritedose Pharma,Ritedose Pharma,6,6,26040711.41,44573867.13,2106796
+224,Legacy Pharmace,Legacy Pharmace,26,26,37337743.73,44504415.13,5365873
+225,Coopersurgical,Coopersurgical,4,4,25555947.41,43286374.52,41276
+226,Array/Pfizer,Array/Pfizer,2,2,22464284.52,43131439.55,3075
+227,Fougera/Sandoz,Fougera/Sandoz,27,27,33807597.57,43026999.77,2193409
+228,Astellas Pharma*,Astellas Pharma,2,2,29105047.18,42481189.26,18017
+229,Merck Sharp & D*,Merck Sharp & D,5,5,25492859.49,42369409.45,7172
+230,Ina Pharmaceuti,Ina Pharmaceuti,4,4,0.00,42144405.76,28622
+231,Biodel/Collegiu,Biodel/Collegiu,1,1,26718689.13,41886561.62,58239
+232,Perrigo/Padagis,Perrigo/Padagis,55,55,91681336.86,41834937.20,1393791
+233,"KVK-Tech, Inc.","KVK-Tech, Inc.",27,27,55672117.20,40561498.19,2748671
+234,Bayer Healthcar,Bayer Healthcar,2,2,32311720.16,39817915.10,965
+235,Mayne Pharma In,Mayne Pharma In,73,73,33619384.99,39454960.19,549293
+236,"Civica, Inc.","Civica, Inc.",45,45,4133119.50,39118206.48,220838
+237,"Trupharma, LLC.","Trupharma, LLC.",33,33,31900113.36,39023444.69,2486724
+238,Tolmar Inc.,Tolmar Inc.,3,3,11116250.17,38699419.43,17856
+239,Cosette Pharmac,Cosette Pharmac,44,44,16696747.87,37185601.70,921325
+240,"Akarx, Inc.","Akarx, Inc.",1,1,6293626.37,36382442.01,2642
+241,Recordati Rare,Recordati Rare,7,7,5413716.51,36216866.00,2782
+242,Fresenius-Novap,Fresenius-Novap,23,23,41839039.99,36188240.07,129502
+243,Stemline Therap,Stemline Therap,2,2,1681204.64,35885287.75,1590
+244,Sunovion-Sumito,Sunovion-Sumito,3,3,1527519042.70,35698052.97,28757
+245,Santarus Inc/Sa,Santarus Inc/Sa,4,4,5380611.82,35629610.15,7424
+246,H2 Pharma LLC,H2 Pharma LLC,25,25,3942890.62,34927512.91,286371
+247,Slate Run Pharm,Slate Run Pharm,33,33,20746353.64,34879989.86,1657626
+248,Icu Medical Inc*,Icu Medical Inc,1,1,17821480.22,34708210.26,129190
+249,Shire/Takeda Ph,Shire/Takeda Ph,1,1,18842640.85,34019712.93,10618
+250,Albireo/Ipsen,Albireo/Ipsen,1,1,0.00,33976696.80,740
+251,Greenstone LLC.,Greenstone LLC.,56,56,105647775.24,33673099.77,1287196
+252,Ultragenyx Phar,Ultragenyx Phar,2,2,6904820.01,33467524.88,1523
+253,"Micro Labs USA,","Micro Labs USA,",44,44,13164942.50,33389695.92,1655715
+254,Manchester/Miru,Manchester/Miru,1,1,18044354.28,33194122.47,933
+255,BMS-Abraxis Bio,BMS-Abraxis Bio,1,1,68359140.83,32417459.37,16839
+256,Roxane/West-War,Roxane/West-War,42,42,48646137.00,32245932.03,2120584
+257,Apotex Corp*,Apotex Corp,8,8,23945926.23,32162797.24,1124998
+258,Kadmon/Sanofi-A,Kadmon/Sanofi-A,1,1,0.00,32001660.91,1382
+259,Time-Cap Labs,Time-Cap Labs,24,24,10674012.37,31726385.79,5144560
+260,Coherus Bioscie,Coherus Bioscie,4,4,61998872.57,31668187.57,14103
+261,Orphan Europe/R,Orphan Europe/R,2,2,24963880.34,30905407.72,3790
+262,"Hepalink USA, I","Hepalink USA, I",3,3,0.00,30784728.56,448428
+263,Travere Therape,Travere Therape,3,3,12814573.48,30349604.62,3189
+264,Fresenius-Premi,Fresenius-Premi,40,40,38968591.32,30335524.97,157320
+265,Elite Laborator,Elite Laborator,10,10,0.00,29889702.31,1259830
+266,Pfizer US Pharm*,Pfizer US Pharm,5,5,26014167.67,29606844.14,240978
+267,Lifestar Pharma,Lifestar Pharma,38,38,2054341.75,29542221.56,1433916
+268,Somerset Therap,Somerset Therap,39,39,14827430.72,29086649.90,954189
+269,Teva USA*,Teva USA,3,3,24435155.94,28843507.94,1730650
+270,Avanir Pharmace,Avanir Pharmace,1,1,40037441.40,28817026.91,23242
+271,"Myokardia, Inc.","Myokardia, Inc.",1,1,0.00,28324624.84,3627
+272,Alcon Laborator,Alcon Laborator,15,15,13704267.00,28245012.26,157693
+273,Vistapharm/Pai,Vistapharm/Pai,22,22,31924622.12,28079429.90,1940967
+274,Arcutis Biother,Arcutis Biother,1,1,0.00,27686553.31,32465
+275,Dermavant Scien,Dermavant Scien,1,1,0.00,27626250.38,18878
+276,Lfb S.A Dba Hem,Lfb S.A Dba Hem,1,1,0.00,27286903.83,300
+277,Viona Pharmaceu,Viona Pharmaceu,35,35,1456053.20,27161573.86,1495234
+278,"Kite Pharma, In","Kite Pharma, In",2,2,0.00,27152529.55,66
+279,Blueprint Medic,Blueprint Medic,1,1,1830219.89,26888990.61,719
+280,Eton Pharmaceut,Eton Pharmaceut,4,4,26101.36,26739148.06,4139
+281,Calliditas Ther,Calliditas Ther,1,1,0.00,26586731.38,1708
+282,"Uswm, LLC, D.B.","Uswm, LLC, D.B.",4,4,0.00,26281192.24,9796
+283,Westminster Pha,Westminster Pha,80,80,4927750.66,26081269.56,1799268
+284,Wilshire Pharma,Wilshire Pharma,12,12,6818658.59,25811558.83,103146
+285,Acella Pharmace,Acella Pharmace,27,27,15708392.64,25639302.28,963942
+286,Chemocentryx/Am,Chemocentryx/Am,1,1,0.00,25506761.50,1609
+287,Cycle Pharmaceu,Cycle Pharmaceu,3,3,12312699.44,25216238.74,987
+288,Endo Pharm Inc.,Endo Pharm Inc.,6,6,34471763.71,24948179.28,6322
+289,Trifluent Pharm,Trifluent Pharm,3,3,0.00,24800006.25,17470
+290,Jubilant Cadist,Jubilant Cadist,29,29,41504775.61,24580178.68,2008460
+291,Teva Select Bra,Teva Select Bra,1,1,4722983.88,24339726.06,52587
+292,Myl-Via/Xiromed,Myl-Via/Xiromed,12,12,18860627.74,24001356.93,800575
+293,Camber Pharmace*,Camber Pharmace,4,4,7412023.31,23693294.45,1610037
+294,Grifols,Grifols,4,4,36818895.92,23538882.57,6590
+295,Italfarmaco Spa,Italfarmaco Spa,1,1,0.00,23249068.78,430
+296,Intercept Pharm,Intercept Pharm,1,1,15018098.91,23088257.15,2168
+297,Durata/Allergan,Durata/Allergan,1,1,11747499.39,22976197.07,6159
+298,Neos Brands/Ayt,Neos Brands/Ayt,2,2,23973986.38,22777422.83,42478
+299,Chartwell Rx Ll,Chartwell Rx Ll,133,133,3778894.59,22764137.17,594856
+300,Puma Biotechnol,Puma Biotechnol,1,1,36562457.17,22200197.13,1269
+301,Marinus Pharmac,Marinus Pharmac,1,1,0.00,22174316.71,1323
+302,Valinor Pharma,Valinor Pharma,1,1,0.00,22060861.09,55125
+303,West-Ward/Hikma*,West-Ward/Hikma,9,9,38930252.01,21842202.17,901768
+304,Tg Therapeutics,Tg Therapeutics,1,1,0.00,21766917.07,1064
+305,Bayer Inc.,Bayer Inc.,2,2,9042957.33,21165891.67,688
+306,Exelan Pharmace,Exelan Pharmace,41,41,4362184.03,21109363.31,276305
+307,Piramal Critica,Piramal Critica,17,17,11485148.23,20748439.37,31213
+308,Leader,Leader,197,197,4290930.44,20148116.26,1328511
+309,Auxilium/Endo P,Auxilium/Endo P,5,5,13058404.93,20077926.89,9435
+310,Springworks The,Springworks The,1,1,0.00,19907118.19,782
+311,Agile Therapeut,Agile Therapeut,1,1,2428.93,19739644.67,48371
+312,Almatica Pharma,Almatica Pharma,9,9,315014.24,19690290.22,90130
+313,"Biocodex, Inc","Biocodex, Inc",1,1,7438505.28,19631571.10,4359
+314,Lifsa Drugs LLC,Lifsa Drugs LLC,4,4,0.00,19584455.59,11027
+315,Paratek Pharmac*,Paratek Pharmac,1,1,3538771.49,19547780.58,3136
+316,Day One Biophar,Day One Biophar,1,1,0.00,19505621.54,505
+317,Apellis Pharmac,Apellis Pharmac,2,2,0.00,19487480.35,5593
+318,Upsher Smith La,Upsher Smith La,17,17,60116305.46,19317773.26,504996
+319,Heron Therapeut,Heron Therapeut,4,4,13831904.20,19313624.44,38350
+320,Mitsubishi Tana,Mitsubishi Tana,3,3,4192183.82,18993573.49,1546
+321,Noven Therapeut,Noven Therapeut,6,6,18218069.57,18902662.37,81651
+322,Shield Therapeu,Shield Therapeu,1,1,0.00,18796739.42,33055
+323,Teva Parenteral,Teva Parenteral,32,32,66375939.37,18763907.76,169561
+324,Zydus Pharmaceu*,Zydus Pharmaceu,2,2,28122005.27,18729389.30,99941
+325,Madrigal Pharma,Madrigal Pharma,1,1,0.00,18660027.53,4612
+326,Digestive Care,Digestive Care,1,1,15304105.48,18633589.69,6306
+327,"Duchesnay USA,","Duchesnay USA,",3,3,21923584.56,18527427.76,68913
+328,GE Health-Novap,GE Health-Novap,3,3,14662408.81,18384591.25,84162
+329,Fresenius-Novap*,Fresenius-Novap,1,1,9962878.86,18350257.10,223983
+330,Covis Pharma,Covis Pharma,6,6,10695363.95,17844699.79,55034
+331,Travere/Mirum P,Travere/Mirum P,1,1,12021580.93,17842996.51,449
+332,Par Pharmaceuti,Par Pharmaceuti,16,16,19478771.60,17670523.88,82700
+333,WG Critical Car,WG Critical Car,24,24,8394769.92,17314429.52,282047
+334,Arbor/Azurity,Arbor/Azurity,13,13,17311415.69,17302860.56,30058
+335,"Vifor Pharma, I","Vifor Pharma, I",1,1,17583789.01,17238912.43,17192
+336,Laurus Labs Lim,Laurus Labs Lim,15,15,620967.56,17169709.32,837374
+337,Taro Pharm USA*,Taro Pharm USA,4,4,12844165.97,17044779.65,1281549
+338,Viatris Special,Viatris Special,14,14,0.00,16988926.29,22169
+339,Armas Pharmaceu,Armas Pharmaceu,23,23,851482.75,16737737.26,368617
+340,Nivagen Pharmac,Nivagen Pharmac,44,44,10184308.57,16696036.76,944050
+341,Major Pharmaceu*,Major Pharmaceu,2,2,1047138.60,16694570.92,2456564
+342,West-Ward-Novap,West-Ward-Novap,13,13,10033278.56,16648170.65,31138
+343,Glenmark Pharma*,Glenmark Pharma,2,2,3508754.42,16509407.97,213070
+344,Dr.Reddy'S Lab*,Dr.Reddy'S Lab,3,3,11564786.32,16270685.97,712863
+345,Carwin Associat,Carwin Associat,7,7,1425021.92,16249701.36,17420
+346,Pharmacosmos Th,Pharmacosmos Th,1,1,0.00,16214982.62,8537
+347,Winthrop US,Winthrop US,12,12,53577180.22,16085352.33,85502
+348,Rigel Pharmaceu,Rigel Pharmaceu,3,3,7508293.38,15947842.86,1173
+349,Method Pharmace,Method Pharmace,33,33,8385411.57,15705095.13,1560437
+350,"Adma Biologics,","Adma Biologics,",3,3,71601.05,15662181.29,2296
+351,Pacira Pharmace,Pacira Pharmace,2,2,0.00,15573715.37,19781
+352,Keryx Biopharma,Keryx Biopharma,1,1,18043628.24,15564146.17,11025
+353,Oxford Pharmace,Oxford Pharmace,10,10,647427.58,15517265.18,1357074
+354,Pacific/Greenst,Pacific/Greenst,8,8,16679836.90,15458464.01,334089
+355,Precision Dose,Precision Dose,40,40,10322110.76,15433126.72,245945
+356,"Yaral Pharma, I","Yaral Pharma, I",3,3,0.00,15378879.21,183300
+357,Fosun Pharma Us*,Fosun Pharma Us,1,1,890267.48,15372202.90,360687
+358,Quagen Pharmace,Quagen Pharmace,17,17,1065286.18,15195239.35,1218692
+359,Coherus/Sandoz,Coherus/Sandoz,1,1,0.00,14941927.47,17469
+360,Insmed Incorpor,Insmed Incorpor,1,1,12485894.93,14934055.37,1014
+361,"Radius Health,","Radius Health,",2,2,9956758.69,14786285.17,5434
+362,Exela Pharma Sc,Exela Pharma Sc,14,14,2671596.14,14548342.70,54132
+363,Cumberland Phar,Cumberland Phar,5,5,11132715.88,14469162.96,46480
+364,"Celltrion USA,","Celltrion USA,",12,12,33283.16,14241544.72,9883
+365,Athenex Pharmac,Athenex Pharmac,40,40,14301360.53,13702405.93,148396
+366,Northstar Rx Ll*,Northstar Rx Ll,11,11,8095672.40,13535273.39,765378
+367,"Cmp Pharma, Inc","Cmp Pharma, Inc",11,11,4550074.41,13429619.63,17621
+368,Amicus Therapeu,Amicus Therapeu,3,3,3120811.81,13329315.33,465
+369,Sunrise Pharmac,Sunrise Pharmac,8,8,8288503.46,13198013.30,1386679
+370,Poly Pharmaceut,Poly Pharmaceut,18,18,4266580.41,13175269.47,31072
+371,Y-Mabs Therapeu,Y-Mabs Therapeu,1,1,0.00,13127860.52,383
+372,Xttrium Labs.,Xttrium Labs.,3,3,7741105.13,12936467.34,1193057
+373,Amneal Bioscien,Amneal Bioscien,24,24,5196317.47,12811973.69,498841
+374,Advanced Accele,Advanced Accele,4,4,2694001.36,12710949.92,822
+375,Eagle Pharmaceu,Eagle Pharmaceu,4,4,1248676.27,12658187.28,2785
+376,Fresenius-Premi*,Fresenius-Premi,2,2,12414177.23,12401977.37,107801
+377,Antares Pharma,Antares Pharma,2,2,1702540.33,12353903.65,18857
+378,Avet-Premierpro,Avet-Premierpro,5,5,17652124.75,12088830.18,123964
+379,Solaris Pharma,Solaris Pharma,6,6,11932.90,11896176.28,98753
+380,Padagis*,Padagis,4,4,6696951.92,11831257.44,950813
+381,Xellia Pharmace,Xellia Pharmace,17,17,6833202.27,11813093.33,59840
+382,Aquestive/Otter,Aquestive/Otter,1,1,4728290.86,11774824.87,6379
+383,Mckesson Packag,Mckesson Packag,49,49,13003759.59,11682109.86,65200
+384,Aptalis/Allerga,Aptalis/Allerga,5,5,17608815.73,11600257.42,33889
+385,Medunik USA,Medunik USA,2,2,2346408.35,11557233.00,7689
+386,Esperion Therap,Esperion Therap,2,2,313390.67,11414323.08,21407
+387,Alcon Consumer,Alcon Consumer,27,27,3333801.25,11342194.80,594708
+388,GE Healthcare,GE Healthcare,4,4,5706813.19,11196897.96,81745
+389,Mylan Spec/Bioc,Mylan Spec/Bioc,5,5,0.00,11158388.45,63136
+390,Idorsia Pharmac,Idorsia Pharmac,1,1,0.00,11144906.15,23796
+391,Avpak,Avpak,152,152,11404817.96,10997518.77,173796
+392,"Medexus Pharma,","Medexus Pharma,",2,2,4806301.26,10986894.78,14951
+393,Mirati Therapeu,Mirati Therapeu,1,1,0.00,10969383.94,602
+394,Amerisource-Gnp,Amerisource-Gnp,183,183,3776980.94,10882791.37,825909
+395,Gilead Sciences*,Gilead Sciences,1,1,0.00,10769789.31,791
+396,Phathom Pharmac,Phathom Pharmac,3,3,0.00,10705073.33,16653
+397,Forte Bio-Pharm,Forte Bio-Pharm,3,3,2479557.75,10695194.28,3984
+398,Gavis/Lupin,Gavis/Lupin,7,7,7951529.51,10691570.51,564337
+399,"Optinose US, In","Optinose US, In",1,1,4165515.45,10680460.82,15407
+400,Ibsa Pharma Inc,Ibsa Pharma Inc,4,4,9014348.70,10679610.87,42871
+401,Allegis Pharmac,Allegis Pharmac,11,11,12055439.31,10639626.00,225347
+402,Deciphera Pharm,Deciphera Pharm,1,1,2562243.15,10572864.55,251
+403,Perrigo/Padagis*,Perrigo/Padagis,4,4,10366517.20,10547932.74,376174
+404,Novo Nordisk-Wa,Novo Nordisk-Wa,10,10,2713665.76,10396231.05,86047
+405,Bayshore Pharma,Bayshore Pharma,17,17,9769190.63,10365129.53,791978
+406,Bausch/Lacer,Bausch/Lacer,1,1,27443.97,10321799.64,10878
+407,Ferring Ph Inc,Ferring Ph Inc,7,7,16880552.55,10262515.10,26795
+408,Aimmune Therape,Aimmune Therape,3,3,50240.20,10112003.20,2872
+409,Edenbridge/Dexc,Edenbridge/Dexc,21,21,8906082.61,10106424.58,490488
+410,Merz,Merz,2,2,21339471.92,10040707.00,14523
+411,WG Critical Car*,WG Critical Car,1,1,7641138.05,9961726.15,47472
+412,Cosette Pharmac*,Cosette Pharmac,2,2,4354202.91,9830167.71,506238
+413,Lantheus Medica,Lantheus Medica,6,6,3375962.45,9764875.28,44747
+414,Burel Pharmaceu,Burel Pharmaceu,14,14,22968938.89,9725579.04,385054
+415,Claris/Baxter,Claris/Baxter,9,9,12758163.35,9655413.89,67427
+416,"Afaxys, Inc.","Afaxys, Inc.",16,16,13054856.37,9547207.91,143984
+417,Hospira-Novaplu,Hospira-Novaplu,30,30,27484822.97,9519576.55,47698
+418,Emergent Device,Emergent Device,1,1,0.00,9383525.00,176430
+419,Woodward Pharma,Woodward Pharma,11,11,1013006.96,9310126.13,30880
+420,Pharmaessentia,Pharmaessentia,1,1,0.00,9286962.80,660
+421,Mannkind Corpor,Mannkind Corpor,1,1,3817594.16,9197504.39,4882
+422,Tarsus Pharmace,Tarsus Pharmace,1,1,0.00,9178679.45,5029
+423,Pari Respirator,Pari Respirator,1,1,15152592.98,9151873.97,2146
+424,Camber Consumer,Camber Consumer,14,14,824433.96,9077862.21,700624
+425,Amag/Covis Phar,Amag/Covis Phar,2,2,152485444.59,9057525.17,25608
+426,Ani Pharmaceuti*,Ani Pharmaceuti,3,3,4393677.64,9050154.77,501519
+427,Atland Pharmace,Atland Pharmace,4,4,0.00,9018608.48,4569
+428,Theratechnologi,Theratechnologi,2,2,4527195.72,8802352.94,1140
+429,Wockhardt USA L,Wockhardt USA L,20,20,13134930.98,8786801.23,133109
+430,Silarx/Lannett,Silarx/Lannett,15,15,20685900.72,8661948.83,433400
+431,Lifestar Pharma*,Lifestar Pharma,2,2,0.00,8444244.14,362326
+432,Rugby*,Rugby,2,2,285975.83,8386006.97,1011988
+433,Amneal Pharmace*,Amneal Pharmace,4,4,12445298.11,8366018.77,94465
+434,Avion Pharmaceu,Avion Pharmaceu,14,14,11756826.55,8292176.82,19485
+435,Aci Healthcare,Aci Healthcare,10,10,16820812.00,8092650.99,597855
+436,Tagi Pharma,Tagi Pharma,14,14,12577728.67,8044736.56,720685
+437,Amici Pharmaceu,Amici Pharmaceu,9,9,815468.88,8013042.66,341023
+438,Progenics Pharm,Progenics Pharm,1,1,0.00,7953236.34,1973
+439,Spectrum Pharma,Spectrum Pharma,1,1,0.00,7925501.37,2314
+440,Oryza Pharmaceu,Oryza Pharmaceu,2,2,0.00,7917865.25,717398
+441,Sola Pharmaceut,Sola Pharmaceut,13,13,0.00,7893524.97,223263
+442,Helsinn Therape,Helsinn Therape,3,3,4924829.14,7687879.69,8265
+443,Therapeut/Mayne,Therapeut/Mayne,3,3,3357555.65,7491622.66,6100
+444,Fosun Pharma Us,Fosun Pharma Us,27,27,2559963.04,7485800.20,79559
+445,Accord Healthca*,Accord Healthca,3,3,19878660.65,7396590.19,90771
+446,Oyster Point Ph,Oyster Point Ph,1,1,0.00,7377396.72,10949
+447,Hospira/Icu Med*,Hospira/Icu Med,1,1,27937331.97,7289098.45,5093
+448,West-Ward-Premi,West-Ward-Premi,8,8,5284484.06,7280115.37,34645
+449,Amring-Nordic,Amring-Nordic,7,7,6324562.26,7244240.03,80252
+450,Sky Pharmaceuti,Sky Pharmaceuti,24,24,1575428.52,7170090.25,28556
+451,Pierre Fabre Ph,Pierre Fabre Ph,1,1,3336816.57,7157168.34,9135
+452,Aveo Pharmaceut,Aveo Pharmaceut,1,1,0.00,7153987.53,248
+453,"Kaleo, Inc.","Kaleo, Inc.",1,1,0.00,7143856.26,10909
+454,Ipsen/Eton Phar,Ipsen/Eton Phar,1,1,7618480.34,7124578.77,305
+455,Karyopharm Ther,Karyopharm Ther,1,1,2420029.39,6997396.94,248
+456,Be Pharmaceutic,Be Pharmaceutic,8,8,2124476.11,6945636.40,23964
+457,X-Gen Pharmaceu,X-Gen Pharmaceu,19,19,10859528.79,6914603.80,20634
+458,Novadoz Pharmac*,Novadoz Pharmac,2,2,0.00,6862954.79,336436
+459,Agios Pharmaceu,Agios Pharmaceu,1,1,0.00,6698158.93,268
+460,App-Premierpro,App-Premierpro,13,13,5684260.25,6670187.27,32897
+461,Caraco/Sun Phar,Caraco/Sun Phar,22,22,16626962.40,6660223.03,526577
+462,Ohm Labs.,Ohm Labs.,14,14,5098661.39,6657778.19,677045
+463,Genus Lifescien,Genus Lifescien,13,13,1288951.12,6549943.95,104922
+464,Evofem Bioscien,Evofem Bioscien,1,1,26011.62,6520661.24,17075
+465,Nobelpharma Ame,Nobelpharma Ame,1,1,0.00,6510867.72,2061
+466,International M,International M,13,13,2652498.13,6422772.37,36287
+467,Emmaus Medical,Emmaus Medical,1,1,11749164.74,6394483.87,2318
+468,Carlsbad Tech,Carlsbad Tech,10,10,9380327.44,6327824.70,524416
+469,Hospira-Novaplu*,Hospira-Novaplu,2,2,5791860.09,6274158.67,66910
+470,Sentynl Therapu,Sentynl Therapu,1,1,0.00,6270954.45,62
+471,Nova Laboratori,Nova Laboratori,1,1,5423001.12,6263467.35,4915
+472,Meitheal-Health,Meitheal-Health,3,3,0.00,6194823.77,22696
+473,Averitas Pharma,Averitas Pharma,1,1,0.00,6166969.89,2436
+474,Kremers/Lannett,Kremers/Lannett,15,15,39492979.05,6127780.56,179328
+475,Sandoz*,Sandoz,8,8,21209985.36,6100502.09,90480
+476,Braintree/Sebel,Braintree/Sebel,4,4,8712334.65,5883711.17,44835
+477,Greenstone LLC.*,Greenstone LLC.,2,2,25784165.44,5841306.08,200825
+478,Astrazeneca/H2,Astrazeneca/H2,2,2,10414898.19,5815660.28,8915
+479,Ranbaxy/Sun Pha,Ranbaxy/Sun Pha,17,17,11542443.82,5728096.39,243285
+480,Perrigo/Goodsen,Perrigo/Goodsen,57,57,1710524.56,5649683.96,451349
+481,Shionogi Pharma,Shionogi Pharma,4,4,1751905.05,5618406.16,24220
+482,Affordable Phar,Affordable Phar,3,3,1710816.96,5587306.71,172563
+483,Hospira/Icu Med,Hospira/Icu Med,12,12,65148637.40,5512752.97,7786
+484,"Secura Bio, Inc","Secura Bio, Inc",1,1,0.00,5491775.04,109
+485,Acorda/Merz,Acorda/Merz,2,2,7921744.89,5466111.98,1440
+486,Ultragenyx/Kyow,Ultragenyx/Kyow,1,1,108588231.00,5394814.77,367
+487,Mylan Instituti*,Mylan Instituti,6,6,14338037.01,5216452.50,66476
+488,Opko Pharmaceut,Opko Pharmaceut,1,1,3450455.24,5206166.79,3463
+489,Hra Pharma Amer,Hra Pharma Amer,1,1,205842.25,5178580.94,93063
+490,Leadiant Biosci,Leadiant Biosci,5,5,7418150.02,5098266.16,2710
+491,Nexus Pharmaceu,Nexus Pharmaceu,17,17,5347837.69,5031108.73,7874
+492,Sigmapharm Labo,Sigmapharm Labo,9,9,4530911.05,4978893.52,75707
+493,Spark Therapeut,Spark Therapeut,1,1,0.00,4913917.85,19
+494,Kala/Alcon Labo,Kala/Alcon Labo,2,2,205279.44,4865068.89,9913
+495,Leadiant Biosci*,Leadiant Biosci,1,1,4402820.84,4848711.95,20103
+496,Juno/BMS Compan,Juno/BMS Compan,1,1,0.00,4825499.12,13
+497,Partner Therape,Partner Therape,1,1,0.00,4803495.65,2577
+498,Pharmaand Gmbh,Pharmaand Gmbh,2,2,0.00,4725398.53,1082
+499,Royal Pharmaceu,Royal Pharmaceu,3,3,3175505.19,4669748.83,119945
+500,Redhill Biophar,Redhill Biophar,1,1,560538.07,4588056.65,5932
+501,Heritage Pharma,Heritage Pharma,5,5,6493522.32,4585133.91,401131
+502,Ft-Strategic So,Ft-Strategic So,121,121,0.00,4584414.54,259213
+503,"Genbiopro, Inc.","Genbiopro, Inc.",2,2,1462321.49,4565860.76,85727
+504,Supernus/Adamas,Supernus/Adamas,2,2,1670825.73,4523105.59,1501
+505,Jaymac Pharma,Jaymac Pharma,2,2,2317114.68,4513069.39,29110
+506,Immunocore Comm,Immunocore Comm,1,1,0.00,4505263.75,433
+507,Eywa Pharma Inc,Eywa Pharma Inc,18,18,6303510.73,4499490.43,257355
+508,Otsuka America*,Otsuka America,1,1,19621024.88,4446160.04,5649
+509,Eiger/Sentynl,Eiger/Sentynl,1,1,0.00,4405230.00,62
+510,Fougera/Sandoz*,Fougera/Sandoz,1,1,25258762.83,4390846.77,151770
+511,Eli Lilly & Co.*,Eli Lilly & Co.,2,2,5551748.48,4381612.21,4451
+512,"Almaject, Inc*","Almaject, Inc",1,1,2873368.27,4367073.92,68452
+513,Dendreon Corpor,Dendreon Corpor,1,1,4733495.69,4346699.47,105
+514,Rising Pharm*,Rising Pharm,3,3,1344684.23,4260328.57,410616
+515,G1 Therapeutics,G1 Therapeutics,1,1,0.00,4238301.16,2424
+516,Patrin Pharma,Patrin Pharma,19,19,6260274.89,4211476.83,301251
+517,Quallent Pharma,Quallent Pharma,51,51,0.00,4111216.39,30235
+518,Proventn/Sanofi,Proventn/Sanofi,1,1,0.00,4014214.28,118
+519,Leading Pharma*,Leading Pharma,3,3,552814.60,4011394.57,246248
+520,Pacific-Zydus (,Pacific-Zydus (,3,3,0.00,4001002.36,25532
+521,Sagent Pharmace*,Sagent Pharmace,4,4,422075.00,3892066.68,60189
+522,Actavis/Teva*,Actavis/Teva,4,4,5609187.60,3838412.98,50377
+523,Winder Laborato,Winder Laborato,7,7,2743978.36,3829188.90,325936
+524,Leucadia/Hikma,Leucadia/Hikma,6,6,168752.82,3827548.82,24039
+525,Nostrum Laborat,Nostrum Laborat,15,15,11823346.76,3757524.92,134366
+526,Epizyme Inc/Ips,Epizyme Inc/Ips,1,1,2133728.51,3689530.41,246
+527,"Harrow Eye, LLC","Harrow Eye, LLC",5,5,0.00,3668580.03,5840
+528,Eusa Pharma,Eusa Pharma,1,1,0.00,3642694.92,437
+529,Adapt Pharma In,Adapt Pharma In,1,1,57464592.57,3584991.22,28044
+530,Melinta Therape,Melinta Therape,7,7,2427538.47,3543794.07,2123
+531,Intra-Sana Labo,Intra-Sana Labo,2,2,0.00,3522724.24,1672
+532,Eyevance/Harrow,Eyevance/Harrow,5,5,232827.40,3516537.05,10093
+533,Telix Pharmaceu,Telix Pharmaceu,1,1,0.00,3463694.01,778
+534,Viona Pharmaceu*,Viona Pharmaceu,2,2,224477.49,3460914.29,278944
+535,Ohm-Sun Pharmac,Ohm-Sun Pharmac,9,9,5151487.23,3416947.38,156526
+536,Amryt Pharmaceu,Amryt Pharmaceu,1,1,0.00,3369997.61,53
+537,"Aytu Biopharma,","Aytu Biopharma,",9,9,8086407.09,3349519.85,9996
+538,Hikma/Emergent,Hikma/Emergent,1,1,0.00,3334611.75,25672
+539,Vitruvias Thera,Vitruvias Thera,7,7,3957968.49,3305272.66,244960
+540,Avedro/Glaukos,Avedro/Glaukos,1,1,0.00,3303279.80,895
+541,Sm-Strategic So,Sm-Strategic So,104,104,5686753.98,3255094.98,193364
+542,Sandoz-Novaplus,Sandoz-Novaplus,8,8,4363925.24,3239184.93,8931
+543,Antares/Otter,Antares/Otter,1,1,2811346.18,3230160.06,4036
+544,Amylyx Pharmace,Amylyx Pharmace,1,1,0.00,3216964.48,262
+545,Banner Life Sci,Banner Life Sci,1,1,0.00,3214274.89,488
+546,Novartis/Harrow,Novartis/Harrow,6,6,1455401.69,3162031.18,16155
+547,Phlow Corporati,Phlow Corporati,5,5,0.00,3135671.81,4281
+548,Prometic\kedrio,Prometic\kedrio,1,1,0.00,3132157.41,63
+549,Sola Pharmaceut*,Sola Pharmaceut,1,1,0.00,3120360.56,23729
+550,Allergan/Abbvie,Allergan/Abbvie,3,3,1842639.55,3115795.81,4467
+551,Mylan Inst-Nova,Mylan Inst-Nova,8,8,516324.43,3103495.09,34610
+552,Boehringer Ing.*,Boehringer Ing.,1,1,0.00,3047269.72,123
+553,Independ/Prasco,Independ/Prasco,1,1,2049212.87,3030158.29,8229
+554,Tolmar/Cosette,Tolmar/Cosette,1,1,655257.53,3029216.87,163475
+555,Scpharmaceutica,Scpharmaceutica,1,1,0.00,2945624.06,589
+556,"USAntibiotics,","USAntibiotics,",2,2,0.00,2914164.75,166526
+557,Amring-Nordic*,Amring-Nordic,1,1,5001208.18,2901784.40,54056
+558,"Cotherix, Inc.","Cotherix, Inc.",1,1,1050519.23,2897975.62,158
+559,Seton Pharmaceu,Seton Pharmaceu,13,13,3906657.79,2885385.22,87778
+560,Cameron Pharmac,Cameron Pharmac,8,8,321173.85,2873112.36,17960
+561,Pyros Pharmaceu,Pyros Pharmaceu,2,2,0.00,2861418.00,332
+562,Natco Pharma Us,Natco Pharma Us,4,4,0.00,2854984.66,242206
+563,G.M. Pharm,G.M. Pharm,9,9,2475388.53,2809906.78,118848
+564,"Almaject, Inc","Almaject, Inc",11,11,53883.60,2808361.84,21735
+565,Puracap Laborat,Puracap Laborat,12,12,1329610.34,2782204.80,148355
+566,Provepharm Inc.,Provepharm Inc.,6,6,0.00,2768621.11,4715
+567,Dista Labs,Dista Labs,1,1,4358218.48,2738816.06,3253
+568,Virtus Pharmace,Virtus Pharmace,25,25,13940432.94,2703440.12,25871
+569,Epi Health/Mayn,Epi Health/Mayn,1,1,0.00,2691645.73,4335
+570,Clovis/Pharmaan,Clovis/Pharmaan,1,1,9573529.07,2686706.87,213
+571,Biodelivery Sci,Biodelivery Sci,1,1,2004861.62,2670304.89,5995
+572,Mallinck-Specgx*,Mallinck-Specgx,2,2,1851003.09,2643745.71,130996
+573,Chiasma Inc.,Chiasma Inc.,1,1,86374.21,2627635.21,275
+574,Alcon Surgical,Alcon Surgical,4,4,2103919.23,2622298.61,5017
+575,"Genmab US, Inc.","Genmab US, Inc.",1,1,0.00,2597803.23,282
+576,Novugen Pharma,Novugen Pharma,3,3,0.00,2584044.20,37057
+577,Florida Pharmac,Florida Pharmac,15,15,0.00,2565463.13,93054
+578,Janssen/Vanda,Janssen/Vanda,1,1,0.00,2558457.02,254
+579,Palmetto Pharma,Palmetto Pharma,2,2,0.00,2491454.31,5288
+580,Amerigen/Ani Ph,Amerigen/Ani Ph,2,2,3861484.34,2460703.97,93428
+581,HLS Therapeutic,HLS Therapeutic,1,1,2800271.17,2459961.63,1756
+582,Teva/Coopersurg,Teva/Coopersurg,1,1,12564177.46,2456775.67,2579
+583,Adc Therapeutic,Adc Therapeutic,1,1,0.00,2449945.03,161
+584,Teva Women'S He,Teva Women'S He,6,6,5009491.30,2421672.45,8764
+585,Patriot Pharmac,Patriot Pharmac,7,7,72198274.41,2415064.26,74124
+586,"Avyxa Pharma, L","Avyxa Pharma, L",3,3,0.00,2401798.47,900
+587,Morphosys/Incyt,Morphosys/Incyt,1,1,156895.02,2274931.87,536
+588,US World/Supern,US World/Supern,2,2,2881509.90,2223899.29,161
+589,Alimera/Ani Pha,Alimera/Ani Pha,1,1,2231935.32,2215672.80,278
+590,Singular Dreame,Singular Dreame,18,18,0.00,2196768.64,41468
+591,App/Fresenius K*,App/Fresenius K,4,4,2410941.35,2191194.39,7722
+592,Sun Pharmaceuti*,Sun Pharmaceuti,2,2,987268.79,2181721.55,7973
+593,"Cmp Pharma, Inc*","Cmp Pharma, Inc",1,1,1539227.82,2178053.41,14418
+594,Clarus/Tolmar,Clarus/Tolmar,1,1,159266.88,2152412.64,2638
+595,Alembic Pharmac*,Alembic Pharmac,3,3,382909.30,2139608.04,85549
+596,Kesin Pharma,Kesin Pharma,10,10,0.00,2127685.11,9935
+597,Laboratoire Hra,Laboratoire Hra,2,2,774235.78,2119818.62,514
+598,Morton Grove Ph,Morton Grove Ph,24,24,34698072.12,2055319.41,75828
+599,Modavar Pharmac,Modavar Pharmac,12,12,0.00,2026099.55,142641
+600,Eyepoint/Ani Ph,Eyepoint/Ani Ph,1,1,467893.09,2023357.20,239
+601,Thea Pharma Inc,Thea Pharma Inc,7,7,0.00,2021949.06,6519
+602,Bausch Health U*,Bausch Health U,1,1,3403891.04,1987267.73,84
+603,Sheffield Pharm,Sheffield Pharm,5,5,165812.03,1969987.74,121213
+604,"Verona Pharma,","Verona Pharma,",1,1,0.00,1964536.81,712
+605,Edwards Pharm.,Edwards Pharm.,10,10,1374295.09,1926449.14,124432
+606,"Alk-Abello, Inc","Alk-Abello, Inc",3,3,0.00,1910124.10,5005
+607,Validus Pharmac,Validus Pharmac,6,6,2498871.20,1909190.16,4379
+608,Kowa Pharmaceut,Kowa Pharmaceut,2,2,6105822.87,1905471.94,5032
+609,Greenstone/Pras,Greenstone/Pras,4,4,45878892.03,1884182.07,35244
+610,Pfizer-Novaplus,Pfizer-Novaplus,6,6,4779954.36,1872938.24,32349
+611,Kyowa/Cumberlan,Kyowa/Cumberlan,1,1,2906531.95,1869567.56,1098
+612,Acrotech Biopha,Acrotech Biopha,5,5,297167.14,1862767.28,660
+613,Neos Therapeuti,Neos Therapeuti,2,2,0.00,1834904.52,5846
+614,E5 Pharma,E5 Pharma,2,2,5382282.51,1823525.66,21611
+615,Mutual Pharm Co,Mutual Pharm Co,15,15,2548383.48,1793322.29,95186
+616,Dyax Corp./Shir,Dyax Corp./Shir,2,2,81962255.01,1783132.13,81
+617,Danco Labs.LLC,Danco Labs.LLC,1,1,2649265.04,1748863.31,26125
+618,Acella Pharmace*,Acella Pharmace,1,1,470958.59,1714707.75,100450
+619,Slayback/Azurit,Slayback/Azurit,2,2,0.00,1711475.05,463
+620,Orphalan S.A.,Orphalan S.A.,1,1,0.00,1700732.38,98
+621,Hikma Specialty,Hikma Specialty,2,2,4877335.37,1685464.15,7019
+622,Marnel Pharm.,Marnel Pharm.,1,1,0.00,1673375.72,1685
+623,Verrica Pharmac,Verrica Pharmac,1,1,0.00,1660254.51,1902
+624,"Evoke Pharma, I","Evoke Pharma, I",1,1,0.00,1659162.27,803
+625,Millicent Pharm,Millicent Pharm,2,2,526572.85,1637755.22,3628
+626,"Analog Pharma,","Analog Pharma,",2,2,1981364.13,1598097.63,9323
+627,Amer. Regent*,Amer. Regent,2,2,3943611.15,1592885.80,21805
+628,True Marker Pha,True Marker Pha,2,2,0.00,1586279.14,812
+629,Aprecia/Prasco,Aprecia/Prasco,1,1,288578.82,1564965.38,1976
+630,Up-Sm/Tonix Pha,Up-Sm/Tonix Pha,2,2,0.00,1564414.07,1643
+631,Apotex-Novaplus,Apotex-Novaplus,4,4,1484653.03,1522563.89,5857
+632,Solco Healthcar*,Solco Healthcar,1,1,206426.85,1512576.12,71044
+633,Mylan/Auromedic,Mylan/Auromedic,4,4,4948724.58,1496097.56,1648
+634,Aadi Bioscience,Aadi Bioscience,1,1,0.00,1491723.06,95
+635,Sanofi-Premierp,Sanofi-Premierp,2,2,3542252.21,1481840.63,13280
+636,I3 Pharmaceutic,I3 Pharmaceutic,6,6,0.00,1429105.10,33627
+637,Verity Pharmace,Verity Pharmace,2,2,0.00,1417156.36,1389
+638,Saol/Amneal Pha,Saol/Amneal Pha,2,2,7769362.13,1401164.93,1925
+639,"Micro Labs USA,*","Micro Labs USA,",1,1,1366150.32,1400386.97,4806
+640,TWI Pharmaceuti,TWI Pharmaceuti,10,10,2209214.76,1399003.22,8647
+641,Accord Biopharm,Accord Biopharm,2,2,24435.51,1394497.56,921
+642,Apollo/Provepha,Apollo/Provepha,4,4,430109.45,1391498.00,1067
+643,Macrogen/Terser,Macrogen/Terser,1,1,0.00,1388752.31,231
+644,Novitium Pharma,Novitium Pharma,2,2,0.00,1382536.96,4335
+645,Braintree Labs.,Braintree Labs.,2,2,0.00,1371768.48,10791
+646,Owp Pharmaceuti,Owp Pharmaceuti,8,8,1073722.59,1371099.22,2191
+647,Ocular Therapeu,Ocular Therapeu,1,1,21611.11,1363525.10,3945
+648,Pharmaka Generi,Pharmaka Generi,1,1,0.00,1319841.71,540
+649,Woodward Pharma*,Woodward Pharma,1,1,4573092.06,1269891.28,4192
+650,Athenex Pharmac*,Athenex Pharmac,1,1,2716686.64,1268185.26,41484
+651,Sebela/Legacy P,Sebela/Legacy P,5,5,1769938.50,1254024.20,1193
+652,Par Pharm.*,Par Pharm.,1,1,12733804.66,1243134.99,887
+653,Bausch & Lomb I*,Bausch & Lomb I,1,1,3938150.84,1235262.06,52867
+654,"Alliance Labs,","Alliance Labs,",4,4,1025511.14,1218343.46,16171
+655,Medimetriks Pha,Medimetriks Pha,9,9,236456.98,1217663.81,2499
+656,"Genericus, Inc.","Genericus, Inc.",1,1,3213742.71,1212768.59,345
+657,Napo Pharmaceut,Napo Pharmaceut,1,1,1642490.42,1208547.46,491
+658,Acer Therapeuti,Acer Therapeuti,1,1,0.00,1197554.71,16
+659,"Biocomp Pharma,","Biocomp Pharma,",6,6,1976200.23,1167487.87,25562
+660,Meitheal-Premie,Meitheal-Premie,3,3,1450082.70,1162695.43,8880
+661,Bluepoint/Oncop,Bluepoint/Oncop,8,8,0.00,1155348.46,5654
+662,Alvogen Inc*,Alvogen Inc,5,5,8391648.31,1155166.20,35851
+663,International M*,International M,1,1,1029554.76,1140535.14,13471
+664,Hosp/Pfiz-Premi,Hosp/Pfiz-Premi,8,8,603211.04,1115221.87,14650
+665,Burel/Prasco La,Burel/Prasco La,2,2,0.00,1111277.65,19120
+666,Bioverativ/Reco,Bioverativ/Reco,1,1,0.00,1103550.01,132
+667,Sagent-Premierp,Sagent-Premierp,7,7,4714183.12,1082879.51,21927
+668,Ahp*,Ahp,1,1,108333.35,1034372.99,22585
+669,Urogen Pharma,Urogen Pharma,1,1,0.00,1029871.31,125
+670,Archis Pharma L,Archis Pharma L,8,8,0.00,1016266.45,19489
+671,Par-Premier Pro,Par-Premier Pro,6,6,902972.08,1001701.55,5726
+672,Capital Pharmac,Capital Pharmac,5,5,362913.18,958845.47,61377
+673,Long Grove Phar,Long Grove Phar,5,5,0.00,958317.07,48469
+674,"Fleet,C.B. Co.","Fleet,C.B. Co.",10,10,528112.61,955889.44,34904
+675,Solstice/Supern,Solstice/Supern,1,1,1043878.16,954054.53,1194
+676,Larken Labs,Larken Labs,9,9,593788.18,945711.93,63971
+677,Teva-Premierpro,Teva-Premierpro,2,2,697210.74,939409.40,6428
+678,Alvogen/Upsher,Alvogen/Upsher,1,1,2565329.36,934420.61,1847
+679,Mission Pharm.,Mission Pharm.,12,12,882417.69,933535.70,6508
+680,Nephro-Tech,Nephro-Tech,6,6,904841.84,925007.03,80943
+681,Aptevo Biothera,Aptevo Biothera,1,1,3003700.54,923829.64,13
+682,Novartis/Sandoz*,Novartis/Sandoz,1,1,2003581.35,893306.87,134
+683,Coherus/Meithea,Coherus/Meithea,1,1,0.00,890460.89,818
+684,Brookfield Phar,Brookfield Phar,7,7,72823.46,889053.62,7047
+685,Lexicon Pharmac,Lexicon Pharmac,1,1,0.00,871571.91,1173
+686,Apotex-Premierp,Apotex-Premierp,1,1,0.00,870698.55,6037
+687,Galderma Labora,Galderma Labora,9,9,20405157.83,861440.53,1186
+688,"Avenacy, Inc","Avenacy, Inc",9,9,0.00,854574.76,3362
+689,Ferring Pharmac,Ferring Pharmac,3,3,153140.96,834504.97,175
+690,Slate Run Pharm*,Slate Run Pharm,3,3,997836.41,830151.01,7519
+691,Galt Pharmaceut,Galt Pharmaceut,2,2,0.00,806686.36,619
+692,Dusa/Sun Pharma,Dusa/Sun Pharma,1,1,651894.60,795444.90,2041
+693,Biogen-Idec*,Biogen-Idec,1,1,1703983.90,795025.88,98
+694,Auromedics-Nova,Auromedics-Nova,7,7,1121622.97,784667.63,4073
+695,Protega Pharmac,Protega Pharmac,1,1,0.00,782960.38,516
+696,Hm-Strategic So,Hm-Strategic So,45,45,1244049.73,771975.63,66670
+697,Redhill/Valinor,Redhill/Valinor,1,1,1794441.54,742277.40,1980
+698,Sagent-Novaplus,Sagent-Novaplus,7,7,456743.35,734416.23,1717
+699,Quinn-Fpp,Quinn-Fpp,4,4,1228030.40,723609.14,23719
+700,Baxter-Premierp,Baxter-Premierp,6,6,708407.36,698980.93,4401
+701,Quagen Pharmace*,Quagen Pharmace,1,1,0.00,691818.54,24522
+702,Flexion Therape,Flexion Therape,1,1,3699144.51,668491.61,1369
+703,Ritedose Pharma*,Ritedose Pharma,1,1,0.00,665982.02,3244
+704,Hikma-Novaplus,Hikma-Novaplus,5,5,9251.55,662691.65,5221
+705,Sandoz-Premier,Sandoz-Premier,3,3,211901.70,659234.76,4361
+706,Aucta Pharmaceu,Aucta Pharmaceu,2,2,0.00,658579.70,737
+707,Pharmacia-Upjhn*,Pharmacia-Upjhn,1,1,186111.93,653333.82,295
+708,Method Pharmace*,Method Pharmace,1,1,172778.64,651762.36,74352
+709,Pfizer/Baxter,Pfizer/Baxter,1,1,2723183.20,637031.84,2231
+710,Azurity/Carnegi,Azurity/Carnegi,2,2,4573129.46,633948.95,623
+711,Avrio/Atlantis,Avrio/Atlantis,9,9,1283595.90,632427.40,29102
+712,Mylan/Premierpr,Mylan/Premierpr,3,3,2348936.60,615108.86,360
+713,Lupin/Evofem,Lupin/Evofem,1,1,1069571.50,615084.38,2165
+714,Omeros/Rayner,Omeros/Rayner,1,1,610407.14,611089.03,2758
+715,Casper Pharma L,Casper Pharma L,2,2,0.00,609522.30,3435
+716,Fera Pharmaceut,Fera Pharmaceut,4,4,135566.54,557668.65,1062
+717,Sandoz Inc.,Sandoz Inc.,7,7,754781.37,553759.30,3355
+718,"Cipla USA, Inc.*","Cipla USA, Inc.",1,1,0.00,551226.00,1698
+719,Meitheal-Novapl,Meitheal-Novapl,6,6,0.00,541164.30,4943
+720,Astrazeneca/Cov,Astrazeneca/Cov,2,2,11140162.32,540737.04,1136
+721,Baxter-Novaplus,Baxter-Novaplus,9,9,1395347.85,530973.96,2943
+722,Vertical/Avion,Vertical/Avion,7,7,2233282.64,511225.60,2719
+723,Nomax Inc,Nomax Inc,2,2,673756.60,511011.77,11882
+724,Piramal-Novaplu,Piramal-Novaplu,4,4,0.00,505380.16,2084
+725,Almatica/Upsher,Almatica/Upsher,3,3,843208.14,500333.72,922
+726,West-Ward/Hi-No,West-Ward/Hi-No,12,12,112250.28,497566.61,5599
+727,"Plus Pharma,Inc","Plus Pharma,Inc",23,23,898856.38,497207.04,87170
+728,Meda/Mylan Spec,Meda/Mylan Spec,1,1,4328034.00,469359.48,127
+729,Rayner Surgical,Rayner Surgical,1,1,0.00,469224.65,1811
+730,Amneal Bioscien*,Amneal Bioscien,2,2,0.00,468117.98,1937
+731,Ferring Ph Inc*,Ferring Ph Inc,1,1,1995786.05,461929.26,530
+732,Sage Therapeuti,Sage Therapeuti,1,1,615306.47,455843.85,43
+733,Vertical Pharm,Vertical Pharm,3,3,186440.59,455637.95,1180
+734,Women'S Choice,Women'S Choice,4,4,1475993.13,450526.21,4486
+735,Medimmune/Sobi-,Medimmune/Sobi-,1,1,233872250.67,440680.78,250
+736,Novadoz-Premier,Novadoz-Premier,1,1,0.00,431709.95,1481
+737,R-Pharm US,R-Pharm US,1,1,895720.98,431503.34,74
+738,Mylan Specialty,Mylan Specialty,5,5,26083.78,428400.83,6149
+739,Teva-Novaplus,Teva-Novaplus,3,3,171190.79,416271.49,7187
+740,Dash/Natco Phar,Dash/Natco Phar,10,10,412221.80,412894.13,5195
+741,Bioxcel Therape,Bioxcel Therape,1,1,0.00,411471.71,186
+742,Dr. Reddy'S-Nov,Dr. Reddy'S-Nov,3,3,405536.39,390260.15,2047
+743,"Cormedix, Inc.","Cormedix, Inc.",1,1,0.00,390024.26,10860
+744,Llorens Pharm,Llorens Pharm,7,7,44629.26,383557.40,32915
+745,J. Molner Co,J. Molner Co,1,1,0.00,376155.71,895
+746,Phar-Prep/Pfize,Phar-Prep/Pfize,3,3,2070232.61,366623.89,7783
+747,Neurocrine/Amne,Neurocrine/Amne,1,1,19586.15,365559.98,489
+748,Medecor Pharma,Medecor Pharma,2,2,370833.53,360417.75,15339
+749,Tychasis Corpor,Tychasis Corpor,3,3,402567.63,355377.76,12042
+750,Abbvie/Monaghan,Abbvie/Monaghan,4,4,349762.30,343355.30,5280
+751,Kamada Ltd.,Kamada Ltd.,2,2,0.00,342729.68,128
+752,Beach Products,Beach Products,3,3,322181.92,339532.80,6776
+753,Seton Pharmaceu*,Seton Pharmaceu,2,2,387066.93,329268.95,4264
+754,"Innogenix, Inc.","Innogenix, Inc.",2,2,0.00,325391.24,15680
+755,Acertis Pharmac,Acertis Pharmac,2,2,0.00,318443.56,564
+756,Athenex-Novaplu,Athenex-Novaplu,2,2,54790.56,317690.51,1560
+757,Biofrontera Inc,Biofrontera Inc,2,2,89345.64,308837.37,1369
+758,Eugia-Premierpr,Eugia-Premierpr,1,1,0.00,305600.04,4132
+759,Saptalis Pharma,Saptalis Pharma,6,6,0.00,300478.68,13114
+760,Pangea Pharmace,Pangea Pharmace,1,1,0.00,298351.16,1786
+761,Teva/Eton Pharm,Teva/Eton Pharm,1,1,148419.56,293984.43,1904
+762,Halozyme Therap,Halozyme Therap,1,1,263250.11,289690.29,1491
+763,Impel Pharmaceu,Impel Pharmaceu,1,1,0.00,288533.76,165
+764,Nordic/Premierp,Nordic/Premierp,2,2,132420.37,285297.42,782
+765,Woodward/Waylis,Woodward/Waylis,1,1,0.00,277953.14,497
+766,Mayne/Dr. Reddy,Mayne/Dr. Reddy,1,1,86314.05,271591.39,13501
+767,Tetraphase Phar,Tetraphase Phar,1,1,152711.98,270645.60,417
+768,Par Pharm-Novap,Par Pharm-Novap,2,2,0.00,261215.29,367
+769,Eisai Inc./Hels,Eisai Inc./Hels,1,1,6238998.86,251085.38,1858
+770,Slayback/Ani Ph,Slayback/Ani Ph,1,1,0.00,244758.54,236
+771,"Mikart, Inc","Mikart, Inc",1,1,93775.39,244309.22,16708
+772,Centurion Labs,Centurion Labs,3,3,572724.88,239630.49,5234
+773,Mycovia Pharmac,Mycovia Pharmac,1,1,0.00,227697.55,81
+774,Amphastar-Novap,Amphastar-Novap,1,1,1176556.91,223825.88,3783
+775,Edw Pharma,Edw Pharma,1,1,0.00,222313.75,59
+776,Xspire/Key Ther,Xspire/Key Ther,2,2,1198041.61,220195.95,1987
+777,Saol/Kamada Ltd,Saol/Kamada Ltd,3,3,68591.89,215625.23,159
+778,Eci Pharmaceuti,Eci Pharmaceuti,10,10,7387653.18,213753.02,10076
+779,Blue Earth Diag,Blue Earth Diag,1,1,0.00,213162.80,57
+780,Genzyme Corp -,Genzyme Corp -,2,2,336900.53,206153.11,347
+781,Wallace/Mylan,Wallace/Mylan,5,5,4099177.54,202807.70,2900
+782,Kartha Pharmace,Kartha Pharmace,1,1,0.00,196273.66,14119
+783,Nipro Diag/Triv,Nipro Diag/Triv,4,4,12790025.30,190935.54,5775
+784,Antares/Verity,Antares/Verity,1,1,0.00,180616.14,257
+785,Pharmacist Phar,Pharmacist Phar,3,3,62044.85,180489.85,15628
+786,Novartis*,Novartis,1,1,966311.45,167353.85,324
+787,Horizon Pharma,Horizon Pharma,1,1,1454823.38,166430.81,78
+788,Greer Laborator,Greer Laborator,1,1,230270.44,166170.09,352
+789,Sandoz-Novaplus*,Sandoz-Novaplus,1,1,181712.22,165522.17,1075
+790,Acacia Pharma,Acacia Pharma,2,2,0.00,163988.55,809
+791,Brandywine Phar,Brandywine Phar,5,5,0.00,155298.37,2350
+792,Meitheal Pharma*,Meitheal Pharma,1,1,2623.59,153407.91,580
+793,Sun Pharma Glob*,Sun Pharma Glob,1,1,2129962.74,146626.45,9112
+794,Areva Pharmaceu,Areva Pharmaceu,3,3,283663.18,145723.75,162
+795,Perrigo Co.,Perrigo Co.,8,8,173240.41,145528.81,6752
+796,Xellia-Premierp,Xellia-Premierp,1,1,0.00,144428.61,1586
+797,Ars Pharmaceuti,Ars Pharmaceuti,1,1,0.00,144071.36,175
+798,Leader*,Leader,2,2,9049.07,143986.67,14798
+799,Roche Labs.,Roche Labs.,4,4,12194137.24,143512.52,2461
+800,Solco-Novaplus,Solco-Novaplus,1,1,0.00,142378.89,2077
+801,Clearside Biome,Clearside Biome,1,1,0.00,140718.36,228
+802,Provepharm-Nova,Provepharm-Nova,1,1,0.00,140157.88,614
+803,Chartwell Rx Ll*,Chartwell Rx Ll,3,3,0.00,139230.97,2447
+804,Monarch Phrm,Monarch Phrm,2,2,176111.20,138751.68,1036
+805,Mckesson Packag*,Mckesson Packag,1,1,0.00,138279.55,1258
+806,Exela Pharma Sc*,Exela Pharma Sc,1,1,495005.20,136885.81,422
+807,Mallinckrodt Br,Mallinckrodt Br,1,1,302999.92,136166.43,138
+808,Hillestad Pharm,Hillestad Pharm,11,11,163807.70,135785.52,17967
+809,Aquestive Thera,Aquestive Thera,1,1,0.00,133939.88,86
+810,Medicure Intern,Medicure Intern,3,3,199349.99,133924.67,317
+811,Mdd US Operatio,Mdd US Operatio,1,1,130279.00,133558.94,91
+812,Provell Pharmac,Provell Pharmac,1,1,2335213.25,128834.37,12012
+813,Tripoint Therap,Tripoint Therap,1,1,0.00,128272.66,67
+814,Amneal Bio-Nova,Amneal Bio-Nova,1,1,0.00,124182.08,6446
+815,Pfizer-Premierp,Pfizer-Premierp,2,2,182492.45,121971.06,718
+816,Alexion/Astraze,Alexion/Astraze,1,1,162424.24,118977.45,31
+817,Acerus Pharma,Acerus Pharma,1,1,0.00,118841.75,166
+818,Alcon/Novartis,Alcon/Novartis,5,5,133021057.29,117562.88,211
+819,Amneal-Premier,Amneal-Premier,1,1,0.00,115197.14,6503
+820,Spectrum/Acrote,Spectrum/Acrote,1,1,1992904.69,105641.84,13
+821,Virtus Pharmace*,Virtus Pharmace,1,1,2090478.28,102673.94,986
+822,Gc Biopharma Co,Gc Biopharma Co,1,1,0.00,101150.16,13
+823,Depuy Mitek,Depuy Mitek,2,2,320834.83,90977.77,114
+824,Hisun Pharmaceu,Hisun Pharmaceu,4,4,191582.83,88941.56,2322
+825,Actavis/Allerga*,Actavis/Allerga,1,1,416851.04,87758.44,387
+826,Sunvn/Wdwd/Wayl,Sunvn/Wdwd/Wayl,1,1,488025.80,86226.60,138
+827,Zydus USA-Novap,Zydus USA-Novap,4,4,0.00,84672.33,251
+828,Armas Pharmaceu*,Armas Pharmaceu,1,1,69071.48,82350.52,189
+829,Hospira,Hospira,30,30,9291666.72,81841.57,2650
+830,"STI Pharma, LLC","STI Pharma, LLC",5,5,743812.32,80919.44,1454
+831,Avet-Novaplus,Avet-Novaplus,2,2,489629.57,77467.94,1660
+832,American Reg-No,American Reg-No,1,1,11215.13,77222.99,2855
+833,Dr. Reddy'S-Pre,Dr. Reddy'S-Pre,4,4,107408.43,72447.46,876
+834,Arbor Pharmaceu,Arbor Pharmaceu,4,4,253450.80,71852.28,871
+835,Merz North Amer,Merz North Amer,2,2,63716.88,69658.06,85
+836,"Neolpharma, Inc","Neolpharma, Inc",1,1,661.39,67472.15,5119
+837,Xiromed-Novaplu,Xiromed-Novaplu,1,1,0.00,66473.87,337
+838,Patrin Pharma -,Patrin Pharma -,1,1,4782.24,64058.29,151
+839,Noden-Lxo US In,Noden-Lxo US In,1,1,107345.73,59835.30,133
+840,Puretek Corpora*,Puretek Corpora,1,1,745167.51,59700.76,553
+841,Fosun-Novaplus,Fosun-Novaplus,2,2,0.00,52315.75,750
+842,Person & Covey,Person & Covey,5,5,17807.86,50376.48,3059
+843,Sm-Strategic So*,Sm-Strategic So,2,2,85753.49,49561.21,4597
+844,Eyevance Pharma,Eyevance Pharma,1,1,167874.14,49052.18,1362
+845,Medstone Pharma,Medstone Pharma,2,2,1857.39,46583.63,207
+846,Trinity Pharmac,Trinity Pharmac,1,1,1041707.72,46063.96,562
+847,Bongeo Pharmace,Bongeo Pharmace,3,3,66168.09,45710.82,211
+848,Paragon/Bausch,Paragon/Bausch,1,1,880468.02,45540.00,97
+849,Baxter Renal,Baxter Renal,2,2,175119.52,42171.43,57
+850,Lupin Pharmaceu*,Lupin Pharmaceu,1,1,393127.46,40616.68,539
+851,J&j Vision,J&j Vision,1,1,0.00,40209.74,12
+852,Noble Pharmaceu*,Noble Pharmaceu,1,1,94387.25,38818.93,2230
+853,Omnivium Pharma,Omnivium Pharma,4,4,0.00,36941.44,148
+854,Nordic/Novaplus,Nordic/Novaplus,1,1,0.00,36884.62,67
+855,Eugia-Novaplus,Eugia-Novaplus,1,1,0.00,32907.71,115
+856,"Zambon USA, Ltd","Zambon USA, Ltd",1,1,0.00,31361.65,326
+857,Mylan/Archis Ph,Mylan/Archis Ph,4,4,12291036.17,30818.62,284
+858,Pharmacia-Uj-No,Pharmacia-Uj-No,2,2,13599.43,29856.16,340
+859,Intersect Ent,Intersect Ent,1,1,196883.26,29164.75,26
+860,"Emc Pharma, LLC","Emc Pharma, LLC",3,3,0.00,29042.91,2285
+861,Unichem-Ipca,Unichem-Ipca,3,3,0.00,29018.70,3178
+862,"West-Ward, Inc.","West-Ward, Inc.",13,13,7497705.87,27391.59,1441
+863,Covis/Legacy Ph,Covis/Legacy Ph,1,1,51961.68,26925.81,82
+864,Lxo US Inc.,Lxo US Inc.,1,1,0.00,26569.78,76
+865,X-Gen Pharmaceu*,X-Gen Pharmaceu,1,1,0.00,24625.98,309
+866,Oliva Therapeut,Oliva Therapeut,1,1,0.00,24625.05,1923
+867,BMS/H2 Pharma L,BMS/H2 Pharma L,2,2,685884.41,23526.90,470
+868,Actavis U.S. Br,Actavis U.S. Br,1,1,519040.59,23500.60,38
+869,Fresenius USA,Fresenius USA,1,1,0.00,22350.99,19
+870,Amerisource-Gnp*,Amerisource-Gnp,1,1,1634.95,21996.52,2875
+871,Wyeth-Prepr/Pfi,Wyeth-Prepr/Pfi,1,1,47164.66,20888.45,19
+872,Ethicon/Grifols,Ethicon/Grifols,1,1,0.00,20277.35,22
+873,Novadoz-Novaplu,Novadoz-Novaplu,1,1,101284.48,20019.05,325
+874,Accord-Novaplus,Accord-Novaplus,2,2,143979.15,18650.29,56
+875,Vensun/Strides,Vensun/Strides,3,3,1324464.75,18056.42,746
+876,"Scynexis, Inc.","Scynexis, Inc.",1,1,0.00,17784.78,36
+877,Hr Healthcare,Hr Healthcare,1,1,105009.02,16505.89,59
+878,Viiv Healthcare*,Viiv Healthcare,1,1,8727.94,16484.76,95
+879,Konsyl,Konsyl,1,1,353.06,16133.83,692
+880,Xspire Pharma,Xspire Pharma,2,2,2093665.26,16028.28,148
+881,"Oakrum Pharma,","Oakrum Pharma,",1,1,591661.10,14933.03,1705
+882,Patrin Pharma*,Patrin Pharma,1,1,86205.23,14596.35,756
+883,Jazz/Axsome,Jazz/Axsome,1,1,2785735.72,14492.51,15
+884,New Amer/Melint,New Amer/Melint,1,1,250682.50,14323.99,163
+885,Avalo Therapeut,Avalo Therapeut,1,1,0.00,14243.87,34
+886,Qualitest,Qualitest,2,2,2095934.68,12544.69,299
+887,Akron Pharma In,Akron Pharma In,14,14,0.00,12049.06,2165
+888,Daiichi Sankyo/,Daiichi Sankyo/,1,1,1856411.00,11765.26,27
+889,Revance Therape,Revance Therape,1,1,0.00,11553.97,22
+890,Mckesson Medica,Mckesson Medica,2,2,0.00,11266.58,1322
+891,Avvisto Therape,Avvisto Therape,1,1,0.00,11142.81,14
+892,County/Alvogen*,County/Alvogen,1,1,3185475.48,9958.12,143
+893,Prasco/Woodward,Prasco/Woodward,1,1,655736.09,9878.84,21
+894,Hospira/Novatio,Hospira/Novatio,1,1,13846.02,9761.17,257
+895,Gabar Health Sc,Gabar Health Sc,2,2,0.00,9609.18,199
+896,Wallace/Mylan*,Wallace/Mylan,1,1,225797.86,9380.91,581
+897,Vistapharm/Azur,Vistapharm/Azur,1,1,0.00,8745.84,61
+898,Esi Lederle,Esi Lederle,1,1,26983.04,8076.64,19
+899,Lannett Co. Inc*,Lannett Co. Inc,1,1,12773.73,7789.93,77
+900,"Apnar Pharma, L","Apnar Pharma, L",6,6,0.00,7636.86,780
+901,"Enemeez, Inc.","Enemeez, Inc.",1,1,63970.61,7353.84,68
+902,Astrazeneca Lp/,Astrazeneca Lp/,1,1,1095085.21,7046.40,35
+903,Perrigo Diabete,Perrigo Diabete,1,1,12669.69,6980.48,6147
+904,Dash/Natco-Nova,Dash/Natco-Nova,1,1,0.00,6790.44,73
+905,Sanofi-Pasteur,Sanofi-Pasteur,1,1,0.00,6597.03,232
+906,Apozeal Pharmac,Apozeal Pharmac,1,1,0.00,6360.40,142
+907,Vgyaan Pharmace,Vgyaan Pharmace,1,1,0.00,6347.85,26
+908,"Civicascript, L","Civicascript, L",1,1,0.00,6275.79,83
+909,Noble Pharmaceu,Noble Pharmaceu,1,1,80148.60,6247.25,93
+910,Alcon/Imprimis,Alcon/Imprimis,1,1,53905.61,5879.83,16
+911,West-Ward-Novap*,West-Ward-Novap,1,1,80154.38,5804.40,603
+912,Shorla Pharma I,Shorla Pharma I,1,1,0.00,5723.11,11
+913,Zameer Pharmace,Zameer Pharmace,2,2,0.00,5441.06,59
+914,Almaject-Novapl,Almaject-Novapl,1,1,0.00,5415.56,13
+915,Alcon/Eyevance,Alcon/Eyevance,1,1,128684.69,4034.69,17
+916,Hisun-Novaplus,Hisun-Novaplus,1,1,0.00,3688.25,25
+917,Mylan/Aurobindo,Mylan/Aurobindo,1,1,2510255.66,3457.93,34
+918,"Devatis, Inc.","Devatis, Inc.",1,1,0.00,3376.29,19
+919,Kimberly-Clark,Kimberly-Clark,1,1,9378.37,3323.00,20
+920,Puro Pharma Inc,Puro Pharma Inc,3,3,0.00,3287.06,288
+921,Hospira/Amerine,Hospira/Amerine,2,2,9.16,3111.62,88
+922,R.A.Mc Neil Co.,R.A.Mc Neil Co.,3,3,14292.67,2678.17,135
+923,Nephroceuticals,Nephroceuticals,2,2,6720.47,2527.26,207
+924,Zylera/Cerecor,Zylera/Cerecor,1,1,2687.74,2045.14,40
+925,Bioramo,Bioramo,1,1,588545.83,1906.29,37
+926,Baxter/Amerinet,Baxter/Amerinet,1,1,6147.18,1886.99,19
+927,Yiling Pharmace,Yiling Pharmace,6,6,192543.11,1867.09,132
+928,Edenbridge Phar,Edenbridge Phar,1,1,0.00,1759.04,15
+929,Rb Health,Rb Health,1,1,6435.40,1737.49,28
+930,Meda Consumer H,Meda Consumer H,3,3,1124.84,1732.31,624
+931,Ranbaxy Pharma,Ranbaxy Pharma,1,1,13567.99,1416.69,71
+932,Watson Labs,Watson Labs,2,2,90.23,1398.58,264
+933,Valeant,Valeant,1,1,0.00,1366.21,15
+934,Valeant/Paragon,Valeant/Paragon,1,1,128342.32,1179.15,13
+935,UDL,UDL,6,6,17163.37,1079.77,231
+936,Abbott Nutritio,Abbott Nutritio,1,1,616.31,956.72,20
+937,Marnel/Allegis,Marnel/Allegis,1,1,148224.73,925.58,31
+938,Chiesi/Baxter H,Chiesi/Baxter H,1,1,98068.80,912.28,16
+939,GSK/Woodward Ph,GSK/Woodward Ph,1,1,91845.69,737.02,375
+940,Vistapharm,Vistapharm,2,2,581063.21,725.96,394
+941,Akorn Inc.,Akorn Inc.,2,2,1844506.75,673.05,33
+942,Pfizer/Amerinet,Pfizer/Amerinet,1,1,7063.68,671.79,33
+943,Oncor Pharmaceu,Oncor Pharmaceu,2,2,0.00,560.75,41
+944,Mallinckrodt Ph,Mallinckrodt Ph,1,1,200042.19,457.13,82
+945,Hercon,Hercon,1,1,18613.29,439.95,16
+946,Amerigen Pharma,Amerigen Pharma,1,1,66032.13,339.77,17
+947,"Neos, Lp/Aytu B","Neos, Lp/Aytu B",1,1,168831.65,318.85,29
+948,Carnegie Pharma,Carnegie Pharma,1,1,0.00,288.61,15
+949,Mainpointe Phar,Mainpointe Phar,2,2,0.00,264.30,30
+950,X-Gen/Novaplus,X-Gen/Novaplus,1,1,472319.10,250.64,24
+951,Purdue Prod Lp,Purdue Prod Lp,1,1,1336.80,216.47,13
+952,Bausch & Lomb C,Bausch & Lomb C,1,1,781.12,210.88,18
+953,Hospira*,Hospira,2,2,5877.08,204.35,162
+954,Winthrop Us-Pre,Winthrop Us-Pre,1,1,68727.65,199.43,16
+955,Caraco Pharm,Caraco Pharm,1,1,170.21,155.92,18
+956,Wockhardt USA L*,Wockhardt USA L,1,1,49140.03,142.67,89
+957,Bausch/Emerson,Bausch/Emerson,1,1,0.00,139.59,12
+958,Hospira/Novaplu,Hospira/Novaplu,2,2,318.56,96.12,37
+959,Wyeth Pharm,Wyeth Pharm,2,2,607.76,55.40,118
+960,Cypress Pharm.,Cypress Pharm.,1,1,222163.99,47.28,15
+961,Barr,Barr,1,1,0.00,41.41,20
+962,Perrigo/Kirklan,Perrigo/Kirklan,1,1,0.00,28.94,14
+963,Actavis Pharma,Actavis Pharma,2,2,1242.17,27.47,42
+964,West-Ward/Mylan,West-Ward/Mylan,1,1,54179.26,3.86,39
+965,Actavis/Impax G,Actavis/Impax G,1,1,8868.59,1.20,13
+966,Ivax Pharmaceut,Ivax Pharmaceut,1,1,0.00,1.03,74
+967,Abbott Hosp,Abbott Hosp,2,2,0.00,0.00,574
+968,Abraxis Bioscie,Abraxis Bioscie,3,3,0.00,0.00,203
+969,Bayer Inc/Found,Bayer Inc/Found,1,1,0.00,0.00,26
+970,Bedford Labs,Bedford Labs,1,1,0.00,0.00,11
+971,Covis Pharmaceu,Covis Pharmaceu,1,1,0.00,0.00,12
+972,Esp Pharma,Esp Pharma,1,1,0.00,0.00,11
+973,Fougera,Fougera,1,1,19342.33,0.00,11
+974,Geneva Pharm.,Geneva Pharm.,1,1,0.00,0.00,18
+975,Jhp Pharmaceuti,Jhp Pharmaceuti,1,1,0.00,0.00,19
+976,Novartis/Record,Novartis/Record,1,1,1761691.74,0.00,13
+977,Paddock Labs.,Paddock Labs.,1,1,0.00,0.00,74
+978,Pharmacia/Upjhn*,Pharmacia/Upjhn,1,1,854.02,0.00,58
+979,Roxane Labs.,Roxane Labs.,1,1,0.00,0.00,59
+980,Schering/Key,Schering/Key,1,1,0.00,0.00,12
+981,Watson Pharma,Watson Pharma,1,1,0.00,0.00,22
+982,Wyeth Pharm*,Wyeth Pharm,1,1,0.00,0.00,26
+983,Xanodyne Pharm,Xanodyne Pharm,1,1,0.00,0.00,113

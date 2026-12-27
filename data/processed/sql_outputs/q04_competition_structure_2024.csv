@@ -1,0 +1,5 @@
+competition_group,drug_count,total_spend,total_spend_b,spend_share_pct,total_claims,claims_share_pct,avg_spend_per_claim
+1 Mftr (Single Source),3237,91972139681.33,91.97,82.65,95418408.0,12.8,963.88
+11+ Mftrs,319,11016196983.31,11.02,9.9,527868561.0,70.8,20.87
+2 to 4 Mftrs,775,4529466393.74,4.53,4.07,24887623.0,3.34,182.0
+5 to 10 Mftrs,443,3758616102.45,3.76,3.38,97381123.0,13.06,38.6
